@@ -336,7 +336,7 @@ function photoRelief(id, R = 1.52) {
       const u = Math.min(N - 1, Math.max(0, ((x / R + 1) / 2) * N | 0)), v = Math.min(N - 1, Math.max(0, ((z / R + 1) / 2) * N | 0));
       const k = (v * N + u) * 4, lum = (0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2]) / 255;
       const fall = r > 0.82 ? Math.max(0, 1 - (r - 0.82) / 0.18) : 1, f = fall * fall * (3 - 2 * fall);
-      p.setY(i, (0.04 + (lum - 0.3) * 0.26) * f + 0.012 * (1 - f));
+      p.setY(i, (0.04 + Math.max(lum - 0.3, -0.08) * 0.26) * f + 0.012 * (1 - f));
     }
     p.needsUpdate = true; geo.computeVertexNormals();
   };
