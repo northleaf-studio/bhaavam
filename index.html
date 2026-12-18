@@ -119,6 +119,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .plate.out{animation:pout .9s forwards;pointer-events:none}
 @keyframes pout{to{opacity:0;transform:scale(1.06)}}
 @keyframes fadeup{from{opacity:0;transform:translateY(10px)}}
+.heroPhoto{position:absolute;inset:5%;border-radius:50%;overflow:hidden;padding:0;border:0;cursor:pointer;z-index:2;background:#111;box-shadow:0 0 0 3px #d9b44a,0 0 0 9px rgba(217,180,74,.16),0 0 60px rgba(255,190,90,.25),0 34px 60px rgba(0,0,0,.55)}
+.heroPhoto img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.07);transition:transform 1.2s ease}
+.heroPhoto:hover img{transform:scale(1.11)}
+.heroPhoto .own{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);font:700 10px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#f5e2a8;background:rgba(0,0,0,.55);border:1px solid rgba(217,180,74,.6);border-radius:99px;padding:5px 12px;white-space:nowrap}
+.heroPhoto:focus-visible{outline:2px solid var(--gold2);outline-offset:6px}
 .hint{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);letter-spacing:.08em;margin-top:2px}
 .hint svg{animation:sway 2.2s ease-in-out infinite}
 @keyframes sway{50%{transform:translateX(6px)}}
@@ -387,7 +392,7 @@ footer ol a{color:var(--gold2)}
     <svg class="rangoli" id="rangoli" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
   </div>
   <div class="dishname" id="heroName" aria-live="polite"></div>
-  <div class="hint" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#d9b44a" stroke-width="1.5"><path d="M1 6h20M16 1l5 5-5 5M6 1L1 6l5 5"/></svg>Drag the plate · tap any tiffin for 360°</div>
+  <div class="hint" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#d9b44a" stroke-width="1.5"><path d="M1 6h20M16 1l5 5-5 5M6 1L1 6l5 5"/></svg>Tap the plate or any tiffin for a 360° view</div>
   <div class="plaque">OPENING SOON</div>
 
   <div class="strip" aria-label="All our tiffins"><div class="row" id="strip"></div></div>
@@ -680,46 +685,26 @@ function plate(t,{size="",auto=true,dur=24,tilt=48,lazy=true,steam=false}={}){
   return el;
 }
 
-/* ---------- hero ---------- */
-const HERO_SEQ=["bhaavam-special","idli","masala-dosa","vada","pesarattu","ghee-roast","gobi-manchurian","pongal","filter-coffee","hakka-noodles","uttapam","mysore-bonda"];
+/* ---------- hero: one still photo from our kitchen ---------- */
 const byId=Object.fromEntries(TIFFINS.map(t=>[t.id,t]));
-const heroStage=$("#heroStage"); let heroIdx=0, heroPlate, heroTimer;
-let hero3d=null, v3d=null;
-function setHero(i){
-  heroIdx=(i+HERO_SEQ.length)%HERO_SEQ.length; const t=byId[HERO_SEQ[heroIdx]];
-  if(hero3d){ hero3d.setDish(t.id); $("#heroName").innerHTML=`<div class="fade"><b>${t.name}</b><small>${t.te} · ₹${t.price}</small></div>`; return; }
-  const np=plate(t,{dur:26,tilt:44,lazy:false,steam:true}); np.style.position="absolute"; np.style.inset="0";
-  if(heroPlate){const old=heroPlate; heroStage.insertBefore(np,old); old.classList.add("out"); setTimeout(()=>old.remove(),1000);} else heroStage.appendChild(np);
-  attachDrag(np,{hero:true});
-  heroPlate=np; np.onclick=()=>{ if(!np._dragged) openViewer(t.id); };
-  $("#heroName").innerHTML=`<div class="fade"><b>${t.name}</b><small>${t.te} · ${t.price?("₹"+t.price):""}</small></div>`;
-  // preload next
-  const n=byId[HERO_SEQ[(heroIdx+1)%HERO_SEQ.length]]; const im=new Image(); im.src=`img/${n.img}.webp`;
+const heroStage=$("#heroStage"); let heroPlate=null, v3d=null;
+function setHero(){
+  const t=byId["bhaavam-special"];
+  heroStage.insertAdjacentHTML("beforeend",`<button class="heroPhoto" aria-label="${t.name}: open 360° view"><img src="img/bhaavam-special.webp" alt="${t.name} from the Bhaavam kitchen: dosa, idli, vada, bonda, puri, chutneys and sambar" width="960" height="960" fetchpriority="high" decoding="async"><span class="own">Fresh from our kitchen</span></button>`);
+  heroStage.querySelector(".heroPhoto").onclick=()=>openViewer(t.id);
+  $("#heroName").innerHTML=`<div class="fade"><b>${t.name}</b><small>${t.te} · ₹${t.price}</small></div>`;
 }
-function heroLoop(){clearInterval(heroTimer);heroTimer=setInterval(()=>setHero(heroIdx+1),hero3d?7000:5200)}
-
-function enable3D(){
-  if(!window.BH3D||hero3d)return;
-  try{
-    hero3d=new BH3D.Viewer(heroStage,{hero:true}); heroStage.classList.add("is3d");
-    heroStage.querySelectorAll(".plate").forEach(p=>p.remove()); heroPlate=null;
-    heroStage.insertAdjacentHTML("beforeend",'<span class="badge3d">3D · 360°</span>');
-    hero3d.onStart=()=>clearInterval(heroTimer); hero3d.onEnd=()=>heroLoop();
-    let px=0,py=0; const cv=hero3d.renderer.domElement;
-    cv.addEventListener("pointerdown",e=>{px=e.clientX;py=e.clientY});
-    cv.addEventListener("click",e=>{if(Math.hypot(e.clientX-px,e.clientY-py)<6)openViewer(HERO_SEQ[heroIdx])});
-    setHero(heroIdx); heroLoop();
-    $(".hint").lastChild.textContent="Drag to turn the 3D plate · tap to open";
-  }catch(err){hero3d=null;console.warn("3D unavailable",err)}
-}
-addEventListener("bh3d-ready",enable3D);
+/* 3D engine loads only when someone opens a dish */
+let want3d=false;
+function load3D(){ if(want3d)return; want3d=true; const sc=document.createElement("script"); sc.type="module"; sc.src="js/dish3d.js?v=6"; document.body.appendChild(sc); }
+addEventListener("bh3d-ready",()=>{ if(viewer.classList.contains("open")) renderViewer(); });
 
 /* ---------- drag to rotate (hero + viewer) ---------- */
 function attachDrag(el,opt={}){
   const spin=$(".spin",el); let down=false,x0=0,y0=0,ang=0,vel=0,last=0,raf,tilt=parseFloat(el.style.getPropertyValue("--tilt"))||48;
   el._state={get ang(){return ang},set ang(v){ang=v}};
   const readAngle=()=>{const m=getComputedStyle(spin).transform; if(m&&m!=="none"){const v=new DOMMatrix(m); return Math.atan2(v.b,v.a)*180/Math.PI;} return ang;};
-  el.addEventListener("pointerdown",e=>{down=true;el._dragged=false;x0=e.clientX;y0=e.clientY;ang=readAngle();el.classList.remove("auto");spin.style.transform=`rotateZ(${ang}deg)`;cancelAnimationFrame(raf);last=performance.now();if(opt.hero)clearInterval(heroTimer);});
+  el.addEventListener("pointerdown",e=>{down=true;el._dragged=false;x0=e.clientX;y0=e.clientY;ang=readAngle();el.classList.remove("auto");spin.style.transform=`rotateZ(${ang}deg)`;cancelAnimationFrame(raf);last=performance.now();});
   window.addEventListener("pointermove",e=>{ if(!down)return; const dx=e.clientX-x0, dy=e.clientY-y0;
     if(Math.abs(dx)>4)el._dragged=true; const now=performance.now(); vel=dx*0.5/Math.max(1,now-last)*16; last=now;
     ang+=dx*0.5; x0=e.clientX; spin.style.transform=`rotateZ(${ang}deg)`;
@@ -729,7 +714,7 @@ function attachDrag(el,opt={}){
     const coast=()=>{vel*=0.95; ang+=vel; spin.style.transform=`rotateZ(${ang}deg)`; if(Math.abs(vel)>0.05) raf=requestAnimationFrame(coast); else resume();};
     const resume=()=>{ if(opt.viewer&&!viewerAuto) return; // continue auto spin from current angle
       spin.style.transform="";spin.style.animation="none";el.classList.add("auto");spin.offsetWidth;spin.style.animation="";spin.style.animationDelay=(-(((ang%360)+360)%360)/360*parseFloat(el.style.getPropertyValue("--dur")))+"s";
-      if(opt.hero)heroLoop();};
+      };
     raf=requestAnimationFrame(coast);
   };
   window.addEventListener("pointerup",up); window.addEventListener("pointercancel",up);
@@ -770,7 +755,7 @@ function buildMenu(){
 /* ---------- viewer ---------- */
 const viewer=$("#viewer"); let vIdx=0, vPlate, viewerAuto=true, lastFocus;
 function openViewer(id){
-  lastFocus=document.activeElement; vIdx=TIFFINS.findIndex(t=>t.id===id); renderViewer();
+  load3D(); lastFocus=document.activeElement; vIdx=TIFFINS.findIndex(t=>t.id===id); renderViewer();
   viewer.classList.add("open"); document.body.style.overflow="hidden"; $("#vclose").focus();
   history.pushState({v:1},"","#"+id);
 }
@@ -925,10 +910,9 @@ function buildCombos(){$("#combosEl").innerHTML=COMBOS.map(c=>`<div class="combo
     requestAnimationFrame(f)}})();
 
 buildSignatures(); buildPromise(); buildCombos(); buildMisc(); buildLights(); buildRangoli(); buildStrip(); buildGrid(); buildMenu(); buildPillars();
-setHero(0); heroLoop(); observers(); enable3D();
+setHero(); observers();
 if(location.hash&&byId[location.hash.slice(1)]) setTimeout(()=>openViewer(location.hash.slice(1)),300);
 </script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script type="module" src="js/dish3d.js?v=5"></script>
 </body>
 </html>
