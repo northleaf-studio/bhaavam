@@ -407,7 +407,7 @@ footer ol a{color:var(--gold2)}
 
 <section id="promise" class="silk">
   <div class="wrap">
-    <div class="head reveal"><div class="kick">The Bhaavam promise</div><h2>Our word, on every plate</h2><p>Fifty years of feeding families taught us one thing: people come back for food they can trust.</p></div>
+    <div class="head reveal"><div class="kick">The Bhaavam promise</div><h2>Our word, on every plate</h2><p>At Bhaavam every guest is family. Fifty years of feeding families taught us one thing: people come back for quality they can taste and food they can trust.</p></div>
     <div class="promise" id="promiseEl"></div>
     <div class="trust reveal">
       <div class="tb"><b>FSSAI</b><span>Registered · Reg. No. <i data-fssai></i></span></div>
@@ -417,7 +417,7 @@ footer ol a{color:var(--gold2)}
     <div class="seal reveal">
       <div class="sealmark"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="#d9b44a" stroke-width="1.5"/><circle cx="60" cy="60" r="34" fill="none" stroke="#d9b44a" stroke-width="1"/><g class="ring"><text fill="#f6e08a" font-family="Cinzel" font-size="9" letter-spacing="1"><textPath href="#cp" textLength="270" lengthAdjust="spacing">MADE WITH FEELING · 50+ YEARS OF TRUST ·</textPath></text></g><text x="60" y="66" text-anchor="middle" fill="#fff" font-family="Cinzel" font-size="18" font-weight="600">భావం</text></svg></div>
       <p class="serif">“If it is not good enough for our own family, it will never reach your plate.”</p>
-      <span>The Bhaavam family</span>
+      <span>The Bhaavam family · where every guest is family</span>
       <div class="btns" style="max-width:420px;margin:18px auto 0;grid-template-columns:1fr 1fr"><a class="btn gold" href="#menu">See the menu</a><a class="btn wa" data-act="wa" href="#">Order on WhatsApp</a></div>
     </div>
   </div>
@@ -847,6 +847,9 @@ function buildPromise(){
     ["Spotless kitchen","Clean, open kitchen and RO-filtered water for cooking and drinking.","M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"],
     ["Made to order","Every dosa hits the tawa only after you order. Nothing sits waiting.","M12 7v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"],
     ["Made with love","Master chefs cooking family recipes the way you would at home.","M7 10a4 4 0 1 1 3-6.5A4 4 0 1 1 17 10v4H7zM7 14h10v6H7z"],
+    ["Quality-checked","Every ingredient checked by our chefs each morning before it reaches the kitchen."],
+    ["Healthy & wholesome","Light, freshly cooked, home-style food you can eat every day."],
+    ["You are family","Your happiness is how we measure every plate. Not happy? Tell us, and we will make it right."],
     ["Honest prices","Fair Hafeezpet prices with unlimited sambar and chutneys.","M6 4h12M6 9h12M9 4c5 0 5 10 0 10H6l8 7"],
     ["Hot on your plate","Served straight from the stove, fast. Your coffee stays frothy.","M5 9h11v6a5 5 0 0 1-10 0zM16 10h2a2 2 0 0 1 0 4h-2M8 3c0 2 2 2 2 4M12 3c0 2 2 2 2 4"]];
   $("#promiseEl").innerHTML=P.map(([b,t,d])=>`<div class="pm reveal"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg></div><b>${b}</b><span>${t}</span></div>`).join("");
