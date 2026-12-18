@@ -361,7 +361,7 @@ footer ol a{color:var(--gold2)}
 <body>
 <div class="velvet" aria-hidden="true"></div>
 
-<div class="ribbon" aria-label="Opening soon in Hafeezpet, Hyderabad"><div class="track" id="ribbon"></div></div>
+<div class="ribbon" aria-label="Opening soon"><div class="track" id="ribbon"></div></div>
 
 <nav id="nav"><div class="wrap">
   <a class="mark" href="#top">BHAAVAM</a>
@@ -377,7 +377,7 @@ footer ol a{color:var(--gold2)}
     <h1 aria-label="BHAAVAM"><span aria-hidden="true" style="animation-delay:0.00s">B</span><span aria-hidden="true" style="animation-delay:0.08s">H</span><span aria-hidden="true" style="animation-delay:0.16s">A</span><span aria-hidden="true" style="animation-delay:0.24s">A</span><span aria-hidden="true" style="animation-delay:0.32s">V</span><span aria-hidden="true" style="animation-delay:0.40s">A</span><span aria-hidden="true" style="animation-delay:0.48s">M</span></h1>
     <div class="tag foil">WHERE FLAVOURS MEET FEELINGS</div>
     <div class="orn" aria-hidden="true">✦</div>
-    <div class="sub">South Indian Tiffins &amp; Indo-Chinese · Hafeezpet, Hyderabad</div>
+    <div class="sub">South Indian Tiffins &amp; Indo-Chinese</div>
     <div class="legacy">A family legacy of <b>50+ years</b> in food</div>
   </div>
 
@@ -863,7 +863,7 @@ function buildPillars(){
 
 /* ---------- misc ---------- */
 function buildMisc(){
-  const r=["Opening soon","South Indian tiffins","Hafeezpet · Hyderabad","Idli · Dosa · Pesarattu · Filter coffee","Made with love & feeling"];
+  const r=["Opening soon","South Indian tiffins","Idli · Dosa · Pesarattu · Filter coffee","Made with love & feeling"];
   $("#ribbon").innerHTML=r.concat(r,r,r).map(x=>`<span>${x}</span>`).join("");
   $("#times").innerHTML=SITE.timings.map(([a,b])=>`<div class="time"><span>${a}</span><b>${b}</b></div>`).join("");
   $("#addr").textContent=SITE.address||SITE.area; $("#landmark").textContent=SITE.landmark||"";
