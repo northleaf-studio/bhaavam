@@ -321,7 +321,32 @@ const DISH = {
 const NO_PLATE = new Set(["filter-coffee", "hakka-noodles", "schezwan-rice", "veg-manchurian"]);
 const HOT = new Set(["idli", "vada", "plain-dosa", "masala-dosa", "ghee-roast", "onion-dosa", "rava-dosa", "pesarattu", "upma", "pongal", "puri", "uttapam", "mysore-bonda", "punugulu", "sambar", "filter-coffee", "hakka-noodles", "schezwan-rice", "gobi-manchurian", "veg-manchurian", "paneer-manchurian"]);
 
-export function buildDish(id) {
+/* ---------- real-photo relief dish ---------- */
+function photoRelief(id, R = 1.52) {
+  const geo = new THREE.RingGeometry(0.0001, R, 180, 90); geo.rotateX(-Math.PI / 2);
+  const mat = new THREE.MeshPhysicalMaterial({ map: photo(id), roughness: 0.55, clearcoat: 0.25, clearcoatRoughness: 0.5, envMapIntensity: 0.35 });
+  const mesh = new THREE.Mesh(geo, mat); mesh.castShadow = true; mesh.receiveShadow = true; mesh.position.y = 0.03;
+  const img = new Image(); img.src = `img/${id}-s.webp`;
+  img.onload = () => {
+    const N = 160, c = document.createElement("canvas"); c.width = c.height = N; const g = c.getContext("2d");
+    g.filter = "blur(2.5px)"; g.drawImage(img, 0, 0, N, N); const d = g.getImageData(0, 0, N, N).data;
+    const p = geo.attributes.position;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), z = p.getZ(i), r = Math.hypot(x, z) / R;
+      const u = Math.min(N - 1, Math.max(0, ((x / R + 1) / 2) * N | 0)), v = Math.min(N - 1, Math.max(0, ((z / R + 1) / 2) * N | 0));
+      const k = (v * N + u) * 4, lum = (0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2]) / 255;
+      const fall = r > 0.82 ? Math.max(0, 1 - (r - 0.82) / 0.18) : 1, f = fall * fall * (3 - 2 * fall);
+      p.setY(i, (0.04 + (lum - 0.3) * 0.26) * f + 0.012 * (1 - f));
+    }
+    p.needsUpdate = true; geo.computeVertexNormals();
+  };
+  const g = new THREE.Group(); g.add(mesh);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(R, 0.03, 12, 160), new THREE.MeshStandardMaterial({ color: 0x5a3c10, roughness: .5, metalness: .6 })); lip.rotation.x = Math.PI / 2; lip.position.y = 0.04; g.add(lip);
+  return g;
+}
+
+export function buildDish(id, mode = "photo") {
+  if (mode === "photo") { const g = new THREE.Group(); g.add(brassPlate(1.95)); g.add(photoRelief(id)); return g; }
   seed = 1 + [...id].reduce((a, c) => a + c.charCodeAt(0), 0);
   const g = new THREE.Group();
   if (!NO_PLATE.has(id)) g.add(brassPlate());
@@ -369,9 +394,10 @@ export class Viewer {
     document.addEventListener("visibilitychange", () => document.hidden ? this.stop() : this.start());
   }
   resize() { const w = this.c.clientWidth || 300, h = this.c.clientHeight || w; this.renderer.setSize(w, h, false); this.cam.aspect = w / h; this.cam.updateProjectionMatrix(); }
+  setMode(m) { this.mode = m; if (this.id) this.setDish(this.id); }
   setDish(id) {
     const old = this.root.children.slice(); old.forEach(o => { this.root.remove(o); o.traverse(m => { if (m.isMesh) { m.geometry.dispose(); } }); });
-    const d = buildDish(id); d.scale.setScalar(0.001); this.root.add(d); this.dish = d; this.grow = 0; this.hot = HOT.has(id); this.id = id;
+    const d = buildDish(id, this.mode || "photo"); d.scale.setScalar(0.001); this.root.add(d); this.dish = d; this.grow = 0; this.hot = HOT.has(id); this.id = id;
     this.start();
   }
   setAuto(b) { this.auto = b; this.controls.autoRotate = b; }
