@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bhaavam · South Indian Tiffins · Hafeezpet, Hyderabad · Opening Soon</title>
+<meta name="description" content="Bhaavam – where flavours meet feelings. Soft idli, crisp dosa, pesarattu, pongal, puri and filter coffee. A South Indian tiffin centre opening soon in Hafeezpet, Hyderabad.">
+<meta name="theme-color" content="#06261d">
+<meta property="og:title" content="Bhaavam · Where flavours meet feelings">
+<meta property="og:description" content="South Indian tiffins, made with feeling. Opening soon in Hafeezpet, Hyderabad.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/masala-dosa.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306261d'/%3E%3Cpath d='M12 38c6 10 34 10 40 0z' fill='%23d4af37'/%3E%3Cpath d='M32 14c6 8 6 14 0 20-6-6-6-12 0-20z' fill='%23ffb02e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/idli.webp" type="image/webp">
+<style>
+:root{
+  --em:#0b3b2e; --em2:#06261d; --em3:#0f4a3a; --ink:#031a13;
+  --gold:#d9b44a; --gold2:#f6e08a; --gold3:#a67c1b; --cream:#f7eedb; --muted:#b9c9bd;
+  --foil:linear-gradient(100deg,#9c7418 0%,#f7e48f 22%,#d4ac3c 40%,#fff3b8 52%,#b88a22 70%,#f3d77a 88%,#9c7418 100%);
+  --r:22px; --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--cream);background:var(--em2);overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+.velvet{position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(120% 70% at 50% -10%,#12543f 0%,transparent 60%),radial-gradient(50% 35% at 50% 38%,rgba(255,180,80,.07),transparent 70%),
+  radial-gradient(80% 60% at 100% 60%,#0d4535 0%,transparent 70%),
+  radial-gradient(80% 60% at 0% 90%,#0c4031 0%,transparent 70%),
+  linear-gradient(#072a1c,#031510)}
+.velvet:after{content:"";position:absolute;inset:0;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.9'/%3E%3C/svg%3E")}
+.foil{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 9s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.script{font-family:"Great Vibes",cursive;font-weight:400}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{width:min(1180px,100% - 36px);margin-inline:auto}
+
+/* ---------- top banner ---------- */
+.ribbon{position:relative;z-index:30;background:linear-gradient(90deg,#7d5c12,#e8c860,#fff0a8,#d4ac3c,#7d5c12);color:#2a1d02;font:700 11px/1 Manrope;letter-spacing:.24em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+.ribbon .track{display:inline-flex;gap:38px;padding:9px 0;animation:marq 26s linear infinite}
+.ribbon span:before{content:"✦";margin-right:38px;opacity:.6}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:25;transition:background .3s,box-shadow .3s}
+nav.solid{background:rgba(4,29,21,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(217,180,74,.25)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.mark{font:600 19px Cinzel,serif;letter-spacing:.34em;color:#fff;text-decoration:none;padding-left:.34em}
+.navlinks{display:flex;gap:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.navlinks a{text-decoration:none;color:var(--muted);transition:color .2s}
+.navlinks a:hover{color:var(--gold2)}
+.navcta{border:1px solid var(--gold);color:var(--gold2);padding:8px 16px;border-radius:99px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+@media(max-width:820px){.navlinks{display:none}}
+
+/* ---------- string lights ---------- */
+.lights{position:absolute;left:0;right:0;top:0;height:90px;pointer-events:none;z-index:2;overflow:hidden}
+.lights svg{width:100%;height:100%}
+.bulb{animation:tw 2.6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:calc(100svh - 30px);padding:52px 0 22px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
+.frame{position:absolute;inset:12px;border:1.5px solid rgba(217,180,74,.7);border-radius:6px;pointer-events:none}
+.frame:after{content:"";position:absolute;inset:6px;border:1px solid rgba(217,180,74,.4);border-radius:4px}
+.frame i{position:absolute;width:26px;height:26px;border:1.5px solid var(--gold);transform:rotate(45deg);background:var(--em2)}
+.frame i:nth-child(1){top:-14px;left:calc(50% - 13px)}.frame i:nth-child(2){bottom:-14px;left:calc(50% - 13px)}
+.brand{position:relative;z-index:3}
+.brand h1{font:600 clamp(42px,12vw,104px)/1 Cinzel,serif;letter-spacing:.24em;padding-left:.24em;color:#fff;text-shadow:0 0 40px rgba(255,220,140,.25),0 2px 0 rgba(0,0,0,.25)}
+.brand .tag{margin-top:12px;font:600 clamp(11px,3vw,16px) Cinzel,serif;letter-spacing:.32em;padding-left:.32em}
+.brand .sub{margin-top:4px;font-size:11.5px!important;color:var(--muted);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.legacy{margin-top:8px;font:italic 500 clamp(15px,4vw,19px) "Cormorant Garamond",serif;color:var(--cream);opacity:0;transform:translateY(10px);animation:fin 1s 1s forwards}
+.legacy b{font-style:normal;color:var(--gold2);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+@media(min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{text-align:center;padding:14px 6px;border-top:1px solid rgba(217,180,74,.5);border-bottom:1px solid rgba(217,180,74,.2)}
+.stat b{display:block;font:600 clamp(30px,8vw,40px)/1 "Cormorant Garamond",serif}
+.stat span{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px auto 0;color:var(--gold)}
+.orn:before,.orn:after{content:"";height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn:after{transform:scaleX(-1)}
+
+.stage{position:relative;width:min(80vw,40svh,500px);aspect-ratio:1;margin:4px auto 0;z-index:2}
+@media(min-width:900px){.stage{width:min(40vw,37svh,480px)}}
+.glow{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(255,190,90,.38),rgba(255,170,60,.12) 38%,transparent 66%);animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.06);opacity:.8}}
+.rangoli{position:absolute;inset:-12%;opacity:.55;animation:spin 120s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- PLATE (shared 360 component) ---------- */
+.plate{position:relative;width:100%;aspect-ratio:1;perspective:1100px;perspective-origin:50% 0%;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.plate .shadow{position:absolute;left:8%;right:8%;bottom:6%;height:26%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),rgba(0,0,0,.25) 60%,transparent);transform:translateY(var(--sy,0));transition:transform .4s}
+.plate .tilt{position:absolute;inset:6%;transform-style:preserve-3d;transform:rotateX(var(--tilt,48deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.plate .spin{position:absolute;inset:0;border-radius:50%;transform-style:preserve-3d;will-change:transform}
+.plate.auto .spin{animation:spin var(--dur,24s) linear infinite}
+.plate.paused .spin{animation-play-state:paused}
+.rim{position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 20deg,#6d4c0d,#f6dc84,#b48420,#fff1b0,#9a6f16,#e6c25a,#6d4c0d,#f0d276,#a87a1a,#fff1b0,#6d4c0d);
+  box-shadow:0 0 0 1px rgba(255,240,180,.4) inset,0 20px 40px rgba(0,0,0,.5)}
+.rim:before{content:"";position:absolute;inset:3.2%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(80,50,5,.45) 0 1.5deg,transparent 1.5deg 7.5deg);-webkit-mask:radial-gradient(circle,transparent 93%,#000 93.5%);mask:radial-gradient(circle,transparent 93%,#000 93.5%)}
+.food{position:absolute;inset:7%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px #6d4c0d,0 0 18px 4px rgba(0,0,0,.55) inset;background:#2a2010}
+.food img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.food:after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 30px 8px rgba(30,15,0,.45)}
+.spec{position:absolute;inset:6%;border-radius:50%;pointer-events:none;transform:rotateX(var(--tilt,48deg));background:radial-gradient(60% 40% at 32% 22%,rgba(255,250,230,.38),transparent 60%),radial-gradient(90% 90% at 70% 85%,rgba(0,0,0,.28),transparent 60%);mix-blend-mode:soft-light}
+.steam{position:absolute;left:50%;top:6%;width:44%;height:52%;transform:translateX(-50%);pointer-events:none;opacity:0;transition:opacity .6s}
+.plate.hot .steam{opacity:1}
+.steam i{position:absolute;bottom:0;width:22%;height:70%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);filter:blur(10px);animation:rise 4.5s ease-in infinite;opacity:0}
+.steam i:nth-child(1){left:18%}.steam i:nth-child(2){left:42%;animation-delay:1.4s}.steam i:nth-child(3){left:64%;animation-delay:2.7s}
+@keyframes rise{0%{transform:translateY(20%) scaleX(.6);opacity:0}25%{opacity:.75}100%{transform:translateY(-70%) translateX(14px) scaleX(1.5);opacity:0}}
+
+.dishname{position:relative;z-index:3;margin-top:-10px;min-height:60px}
+.dishname b{display:block;font:600 clamp(26px,7vw,40px)/1.1 "Cormorant Garamond",serif;color:#fff}
+.dishname small{display:block;color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+.fade{animation:fadeup .7s both}
+.plate.out{animation:pout .9s forwards;pointer-events:none}
+@keyframes pout{to{opacity:0;transform:scale(1.06)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}}
+.hint{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);letter-spacing:.08em;margin-top:2px}
+.hint svg{animation:sway 2.2s ease-in-out infinite}
+@keyframes sway{50%{transform:translateX(6px)}}
+
+.plaque{position:relative;z-index:3;display:inline-block;margin:10px auto 0;padding:11px 28px;border-radius:8px;background:linear-gradient(180deg,#f7e08a,#c99a2e 55%,#9b7216);color:#2b1e03;font:700 14px Cinzel,serif;letter-spacing:.3em;box-shadow:0 0 0 2px #6d4c0d,0 0 0 4px #e9cd6c,0 10px 30px rgba(0,0,0,.45),0 0 40px rgba(255,200,90,.25)}
+.plaque:after{content:"";position:absolute;inset:0;border-radius:8px;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.65) 45%,transparent 60%);background-size:250% 100%;animation:shine 4s ease-in-out infinite}
+@keyframes shine{0%,40%{background-position:150% 0}100%{background-position:-100% 0}}
+
+/* tiffin strip (all tiffins visible on first screen) */
+.strip{position:relative;z-index:3;width:100%;margin-top:14px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.strip .row{display:flex;gap:14px;width:max-content;animation:marq 70s linear infinite}
+.strip:hover .row{animation-play-state:paused}
+.chip{flex:0 0 auto;width:92px;text-align:center}
+.chip .plate{width:92px}.chip .spec,.card .spec{mix-blend-mode:normal;opacity:.5}
+.chip span{display:block;font-size:11.5px;color:var(--cream);margin-top:-2px;white-space:nowrap}
+.chip:focus-visible{outline:1px solid var(--gold);border-radius:12px}
+
+/* ---------- sections ---------- */
+section{position:relative;padding:84px 0}
+.head{text-align:center;margin-bottom:38px}
+.head .kick{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.head h2{font:600 clamp(32px,8vw,56px)/1.05 "Cormorant Garamond",serif;color:#fff;margin-top:8px}
+.head p{max-width:560px;margin:12px auto 0;color:var(--muted)}
+.divider{height:24px;margin:0 auto;width:min(420px,80%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 24'%3E%3Cg fill='none' stroke='%23d9b44a' stroke-width='1.2'%3E%3Cpath d='M0 12h170M250 12h170'/%3E%3Cpath d='M210 2l10 10-10 10-10-10z'/%3E%3Ccircle cx='185' cy='12' r='3'/%3E%3Ccircle cx='235' cy='12' r='3'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+
+/* filters */
+.filters{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;justify-content:flex-start}
+.filters::-webkit-scrollbar{display:none}
+@media(min-width:820px){.filters{justify-content:center}}
+.filters button{flex:0 0 auto;padding:9px 16px;border-radius:99px;border:1px solid rgba(217,180,74,.35);font-size:13px;color:var(--muted);transition:.25s}
+.filters button.on{background:var(--foil);background-size:200% 100%;color:#2a1d02;border-color:transparent;font-weight:700}
+
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+@media(min-width:1040px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{position:relative;border-radius:var(--r);padding:12px 12px 16px;text-align:center;background:linear-gradient(180deg,rgba(20,80,62,.55),rgba(6,38,29,.7));border:1px solid rgba(217,180,74,.22);box-shadow:0 20px 40px -20px rgba(0,0,0,.6);transition:transform .35s,border-color .35s;cursor:pointer;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 30%,rgba(255,190,90,.16),transparent 70%);pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:rgba(217,180,74,.6)}
+.card .sigb{position:absolute;top:10px;left:10px;z-index:2;font:700 9.5px Manrope;letter-spacing:.1em;text-transform:uppercase;color:#f6e08a;background:linear-gradient(#7a1426,#4a0b17);box-shadow:0 0 0 1px #d9b44a;border-radius:99px;padding:3px 8px}
+.card .deg{position:absolute;top:10px;right:10px;font:700 10px Manrope;letter-spacing:.08em;color:var(--gold2);border:1px solid rgba(217,180,74,.5);border-radius:99px;padding:3px 7px;background:rgba(0,0,0,.25);z-index:2}
+.card h3{font:600 clamp(19px,4.6vw,24px)/1.15 "Cormorant Garamond",serif;color:#fff;margin-top:2px}
+.card .te{font-size:12.5px;color:var(--gold2);opacity:.85}
+.card .pr{margin-top:6px;font-weight:700;color:var(--gold2);font-size:15px}
+.card .pr small{color:var(--muted);font-weight:500;font-size:11.5px}
+.card.hide{display:none}
+
+/* menu */
+.menu{position:relative;max-width:920px;margin:0 auto;padding:clamp(26px,5vw,54px);border-radius:10px;background:radial-gradient(120% 80% at 50% 0%,#0f4a3a,#072a1f);box-shadow:0 0 0 1.5px var(--gold),0 0 0 7px #072a1f,0 0 0 8px rgba(217,180,74,.5),0 40px 80px -30px rgba(0,0,0,.8)}
+.menu .cols{display:grid;gap:30px}
+@media(min-width:760px){.menu .cols{grid-template-columns:1fr 1fr;gap:20px 54px}}
+.menu h4{font:600 13px Cinzel,serif;letter-spacing:.28em;color:var(--gold);background:linear-gradient(90deg,rgba(122,20,38,.55),transparent);padding:8px 10px;border-radius:4px 0 0 4px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid rgba(217,180,74,.25)}
+.mi{display:flex;align-items:baseline;gap:8px;padding:7px 0}
+.mi .n{font:600 19px "Cormorant Garamond",serif;color:#fff}
+.mi .n small{display:block;font:400 12px Manrope;color:var(--muted);margin-top:1px}
+.mi .dots{flex:1;border-bottom:1px dotted rgba(217,180,74,.45);transform:translateY(-5px);min-width:16px}
+.mi .p{font-weight:700;color:var(--gold2);white-space:nowrap}
+.note{margin-top:26px;text-align:center;font-size:12.5px;color:var(--muted)}
+.note b{color:var(--gold2)}
+
+/* story */
+.story{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.story{grid-template-columns:1fr 1.1fr;gap:64px}}
+.arch{position:relative;max-width:420px;margin:0 auto;border-radius:220px 220px 18px 18px;overflow:hidden;box-shadow:0 0 0 2px var(--gold),0 0 0 9px rgba(6,38,29,.9),0 0 0 10px rgba(217,180,74,.5),0 40px 80px -20px rgba(0,0,0,.7)}
+.arch img{aspect-ratio:1/1.08;object-fit:cover;width:100%}
+.arch:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(4,29,21,.7))}
+.story p{color:#dfe7df;margin-top:14px;font-size:16px}
+.story .lead{font:500 clamp(22px,5.4vw,30px)/1.3 "Cormorant Garamond",serif;color:#fff;font-style:italic}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+@media(min-width:600px){.pillars{grid-template-columns:repeat(4,1fr)}}
+.pillar{padding:16px 10px;border-radius:16px;text-align:center;border:1px solid rgba(217,180,74,.25);background:rgba(255,255,255,.03)}
+.pillar svg{width:34px;height:34px;margin:0 auto 6px}
+.pillar b{display:block;font:600 16px "Cormorant Garamond",serif;color:#fff}
+.pillar span{font-size:12px;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;gap:18px}
+@media(min-width:860px){.visit{grid-template-columns:1fr 1fr 1fr}}
+.box{border-radius:var(--r);padding:26px;border:1px solid rgba(217,180,74,.3);background:linear-gradient(180deg,rgba(20,80,62,.5),rgba(6,38,29,.6))}
+.box h3{font:600 26px "Cormorant Garamond",serif;color:#fff;margin:6px 0 10px}
+.box .ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--foil);background-size:200% 100%;color:#2a1d02}
+.time{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(217,180,74,.25);font-size:15px}
+.time b{color:var(--gold2);font-weight:600}
+.tbd{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);border:1px dashed rgba(217,180,74,.6);border-radius:99px;padding:4px 10px}
+.btns{display:grid;gap:10px;margin-top:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;border-radius:14px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:var(--foil);background-size:200% 100%;color:#2a1d02;box-shadow:0 10px 30px -10px rgba(217,180,74,.6)}
+.btn.wa{background:#1f8f55;color:#fff}
+.btn.line{border:1px solid var(--gold);color:var(--gold2)}
+
+/* footer */
+footer{padding:70px 0 calc(110px + var(--safe-b));text-align:center;border-top:1px solid rgba(217,180,74,.25);background:linear-gradient(transparent,rgba(0,0,0,.25))}
+footer .mark{font-size:28px;display:inline-block}
+footer .wish{font-size:clamp(30px,8vw,44px);margin:12px 0 4px}
+footer .small{font-size:12px;color:var(--muted);margin-top:18px}
+footer details{margin:18px auto 0;max-width:760px;text-align:left;font-size:12px;color:var(--muted)}
+footer summary{cursor:pointer;text-align:center;color:var(--gold2);list-style:none}
+footer summary::-webkit-details-marker{display:none}
+footer ol{margin:14px 0 0 18px;display:grid;gap:4px}
+footer ol a{color:var(--gold2)}
+
+/* mobile action bar */
+.bar{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--safe-b));z-index:40;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:8px;border-radius:18px;background:rgba(4,29,21,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(217,180,74,.35),0 16px 40px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.bar.show{transform:none}
+.bar a,.bar button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 4px;border-radius:12px;font-size:11.5px;font-weight:700;text-decoration:none;color:var(--cream)}
+.bar .mid{background:var(--foil);background-size:200% 100%;color:#2a1d02}
+@media(min-width:900px){.bar{left:auto;right:22px;width:380px}}
+
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.brand h1 span{display:inline-block;opacity:0;transform:translateY(18px);animation:lt 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes lt{to{opacity:1;transform:none}}
+.brand .tag,.brand .sub,.brand .orn{opacity:0;transform:translateY(10px);animation:fin 1s .7s forwards}
+@keyframes fin{to{opacity:1;transform:none}}
+/* maroon silk sections with gold zari borders */
+.silk{background:radial-gradient(90% 60% at 50% 0%,rgba(150,30,50,.55),transparent 70%),radial-gradient(70% 50% at 100% 100%,rgba(120,20,40,.5),transparent 70%),linear-gradient(#4a0b17,#2e0610);}
+.silk:before,.silk:after{content:"";position:absolute;left:0;right:0;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='16'%3E%3Crect width='32' height='16' fill='%232e0610'/%3E%3Cpath d='M0 1h32M0 15h32' stroke='%23d9b44a' stroke-width='1.2'/%3E%3Cpath d='M16 3l5 5-5 5-5-5z' fill='%23d9b44a'/%3E%3Ccircle cx='0' cy='8' r='1.6' fill='%23f6e08a'/%3E%3Ccircle cx='32' cy='8' r='1.6' fill='%23f6e08a'/%3E%3C/svg%3E") repeat-x;background-size:32px 16px}
+.silk:before{top:0}.silk:after{bottom:0}
+.silk .pm,.silk .combo{background:linear-gradient(180deg,rgba(255,220,160,.07),rgba(0,0,0,.18));border-color:rgba(217,180,74,.45)}
+.silk .head p,.silk .pm span,.silk .combo p{color:#e6cfc4}
+/* promise */
+.promise{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:900px){.promise{grid-template-columns:repeat(3,1fr);gap:20px}}
+.pm{position:relative;padding:20px 16px;border-radius:var(--r);border:1px solid rgba(217,180,74,.28);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.12));text-align:center}
+.pm .pi{width:52px;height:52px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 1px var(--gold),0 0 0 5px rgba(217,180,74,.12);color:var(--gold2)}
+.pm .pi svg{width:24px;height:24px}
+.pm b{display:block;font:600 clamp(18px,4.6vw,22px)/1.15 "Cormorant Garamond",serif;color:#fff}
+.pm span{display:block;font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.5}
+.seal{text-align:center;margin-top:40px}
+.sealmark{width:128px;margin:0 auto 10px}.sealmark .ring{transform-origin:60px 60px;animation:spin 40s linear infinite}
+.seal p{font-size:clamp(22px,5.6vw,30px);font-style:italic;color:#fff;max-width:640px;margin:0 auto;line-height:1.3}
+.seal span{display:block;margin-top:8px;color:var(--gold2);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+/* signatures + reviews */
+.sigs{display:grid;gap:16px}
+@media(min-width:700px){.sigs{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.sigs{grid-template-columns:repeat(4,1fr)}}
+.sig{position:relative;padding:16px 16px 20px;border-radius:var(--r);text-align:center;cursor:pointer;background:radial-gradient(90% 60% at 50% 30%,rgba(255,190,90,.18),transparent 70%),linear-gradient(180deg,rgba(20,80,62,.6),rgba(6,38,29,.8));box-shadow:0 0 0 1px rgba(217,180,74,.55),0 0 0 5px rgba(6,38,29,.9),0 0 0 6px rgba(217,180,74,.25)}
+.sig .ribbon2{position:absolute;top:14px;left:-6px;z-index:2;background:linear-gradient(#8a1a2e,#4a0b17);color:#f6e08a;border:1px solid #d9b44a;border-left:0;font:700 10px Manrope;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px 5px 14px;border-radius:0 6px 6px 0;box-shadow:0 4px 10px rgba(0,0,0,.4)}
+.sig .plate{width:min(240px,70%);margin:0 auto}
+.sig h3{font:600 26px/1.1 "Cormorant Garamond",serif;color:#fff}
+.sig p{font:italic 500 16px/1.4 "Cormorant Garamond",serif;color:#e8dfc8;margin:6px 0 10px}
+.sig .pr{color:var(--gold2);font-weight:700}
+.reviews{margin-top:30px;display:grid;gap:14px}
+@media(min-width:800px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.rv{padding:20px;border-radius:var(--r);border:1px solid rgba(217,180,74,.3);background:rgba(255,255,255,.03)}
+.rv .st{color:var(--gold2);letter-spacing:3px}
+.rv q{display:block;font:italic 500 19px/1.4 "Cormorant Garamond",serif;color:#fff;margin:8px 0}
+.rv span{font-size:12px;color:var(--muted)}
+.rv.first{grid-column:1/-1;text-align:center;border-style:dashed}
+/* delivery */
+.dl h4{font:600 11px Cinzel,serif;letter-spacing:.24em;color:var(--gold);margin:16px 0 8px}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dgrid .btn{padding:11px 8px;font-size:13.5px;color:#fff}
+.dgrid .btn.wide{grid-column:1/-1}
+/* combos */
+.combos{display:grid;gap:14px}
+@media(min-width:760px){.combos{grid-template-columns:repeat(3,1fr);gap:20px}}
+.combo{position:relative;display:flex;gap:14px;align-items:center;padding:16px;border-radius:var(--r);border:1px solid rgba(217,180,74,.35);background:linear-gradient(135deg,rgba(217,180,74,.14),rgba(6,38,29,.6));overflow:hidden}
+.combo .stack{position:relative;width:96px;height:96px;flex:0 0 96px}
+.combo .stack img{position:absolute;width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #c99a2e,0 6px 14px rgba(0,0,0,.5)}
+.combo .stack img:nth-child(1){left:0;top:0;z-index:3;width:70px;height:70px}.combo .stack img:nth-child(2){z-index:2}.combo .stack img:nth-child(2){right:0;top:12px}.combo .stack img:nth-child(3){left:18px;bottom:0}
+.combo h3{font:600 22px/1.1 "Cormorant Garamond",serif;color:#fff}
+.combo p{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+.combo .row2{display:flex;align-items:center;gap:10px}
+.combo .cp{font:700 20px "Cormorant Garamond",serif;color:var(--gold2)}
+.add{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:99px;background:var(--foil);background-size:200% 100%;color:#2a1d02;font-size:12.5px;font-weight:700;box-shadow:0 6px 16px -6px rgba(217,180,74,.7)}
+.add.pop{animation:pop .4s}
+@keyframes pop{40%{transform:scale(1.15)}}
+.card .add{margin-top:8px;position:relative;z-index:2}
+/* tray */
+.tray{position:fixed;inset:0;z-index:70;display:none}
+.tray.open{display:block}
+.tray .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55);animation:vin .3s both}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:86svh;overflow:auto;border-radius:26px 26px 0 0;padding:10px 20px calc(24px + var(--safe-b));background:linear-gradient(#0f4a3a,#06261d);box-shadow:0 -1px 0 var(--gold),0 -30px 60px rgba(0,0,0,.5);animation:sup .4s cubic-bezier(.2,.8,.2,1) both}
+@media(min-width:900px){.sheet{left:auto;right:22px;bottom:22px;width:420px;border-radius:24px}}
+@keyframes sup{from{transform:translateY(100%)}}
+.sheet .grab{width:44px;height:4px;border-radius:4px;background:rgba(217,180,74,.5);margin:0 auto 12px}
+.sheet h3{font:600 30px "Cormorant Garamond",serif;color:#fff;text-align:center}
+.ti{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(217,180,74,.22)}
+.ti img{width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #c99a2e}
+.ti .nm{flex:1;font:600 18px "Cormorant Garamond",serif;color:#fff;line-height:1.1}
+.ti .nm small{display:block;font:500 12px Manrope;color:var(--gold2)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);font-weight:700}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0;font:700 24px "Cormorant Garamond",serif;color:var(--gold2)}
+.total span{font:500 13px Manrope;color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:20px 0}
+.bar .mid em{font-style:normal}
+
+/* viewer modal */
+.viewer{position:fixed;inset:0;z-index:60;display:none;flex-direction:column;background:radial-gradient(90% 60% at 50% 35%,#14543f,#041d15 75%);overflow-y:auto;overscroll-behavior:contain}
+.viewer.open{display:flex;animation:vin .35s both}
+@keyframes vin{from{opacity:0}}
+.vtop{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;position:sticky;top:0;z-index:3}
+.round{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(217,180,74,.5);background:rgba(0,0,0,.25);color:var(--gold2)}
+.vbadge{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.vbody{flex:1;display:grid;gap:10px;align-content:start;padding:0 18px 30px;width:min(1100px,100%);margin:0 auto}
+@media(min-width:900px){.vbody{grid-template-columns:1.1fr 1fr;align-items:center;align-content:center;gap:40px}}
+.vstage{position:relative;width:min(92vw,560px);margin:0 auto}
+.vstage .glow{inset:-8%}
+.vstage .plate{cursor:grab}
+.vstage .plate:active{cursor:grabbing}
+.vctrl{display:flex;justify-content:center;gap:8px;margin-top:4px;flex-wrap:wrap}
+.vctrl button{padding:8px 14px;border-radius:99px;border:1px solid rgba(217,180,74,.4);font-size:12.5px;color:var(--cream)}
+.vctrl button.on{background:rgba(217,180,74,.2);color:var(--gold2);border-color:var(--gold)}
+.vinfo{text-align:center}
+@media(min-width:900px){.vinfo{text-align:left}}
+.vinfo .te{color:var(--gold2);letter-spacing:.06em}
+.vinfo h2{font:600 clamp(36px,9vw,64px)/1 "Cormorant Garamond",serif;color:#fff;margin:4px 0 12px}
+.vinfo p{color:#dfe7df;max-width:520px;margin:0 auto}
+@media(min-width:900px){.vinfo p{margin:0}}
+.vprice{display:inline-flex;align-items:baseline;gap:8px;margin:18px 0 6px;font:700 30px "Cormorant Garamond",serif;color:var(--gold2)}
+.vprice small{font:500 12px Manrope;color:var(--muted)}
+.pairs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px 0 18px}
+@media(min-width:900px){.pairs{justify-content:flex-start}}
+.pairs span{font-size:12px;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(217,180,74,.25)}
+.vnav{display:flex;gap:10px;justify-content:center;margin-top:14px}
+@media(min-width:900px){.vnav{justify-content:flex-start}.vinfo .btns{margin:0!important}}
+.toast{position:fixed;left:50%;bottom:calc(96px + var(--safe-b));transform:translate(-50%,30px);opacity:0;z-index:80;background:#fff3c4;color:#2a1d02;padding:12px 18px;border-radius:12px;font-size:14px;font-weight:600;box-shadow:0 14px 40px rgba(0,0,0,.4);transition:.35s;pointer-events:none;max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.diya{width:74px;margin:44px auto 0;position:relative}
+.flame{position:absolute;left:50%;top:-24px;width:16px;height:30px;margin-left:-8px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff8d0,#ffc53a 40%,#ff7a00 70%,transparent 72%);filter:drop-shadow(0 0 12px #ffb02e) drop-shadow(0 0 26px rgba(255,150,40,.7));animation:flick 1.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes flick{0%,100%{transform:scale(1) rotate(-2deg)}30%{transform:scale(1.08,.94) rotate(2deg)}60%{transform:scale(.95,1.06) rotate(-1deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:0s!important;animation-iteration-count:1!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="velvet" aria-hidden="true"></div>
+
+<div class="ribbon" aria-label="Opening soon in Hafeezpet, Hyderabad"><div class="track" id="ribbon"></div></div>
+
+<nav id="nav"><div class="wrap">
+  <a class="mark" href="#top">BHAAVAM</a>
+  <div class="navlinks"><a href="#tiffins">Tiffins</a><a href="#promise">Promise</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit</a></div>
+  <a class="navcta" href="#menu">Menu</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="lights" aria-hidden="true"><svg id="lights" preserveAspectRatio="none"></svg></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="frame" aria-hidden="true"><i></i><i></i></div>
+  <div class="brand">
+    <h1 aria-label="BHAAVAM"><span aria-hidden="true" style="animation-delay:0.00s">B</span><span aria-hidden="true" style="animation-delay:0.08s">H</span><span aria-hidden="true" style="animation-delay:0.16s">A</span><span aria-hidden="true" style="animation-delay:0.24s">A</span><span aria-hidden="true" style="animation-delay:0.32s">V</span><span aria-hidden="true" style="animation-delay:0.40s">A</span><span aria-hidden="true" style="animation-delay:0.48s">M</span></h1>
+    <div class="tag foil">WHERE FLAVOURS MEET FEELINGS</div>
+    <div class="orn" aria-hidden="true">✦</div>
+    <div class="sub">South Indian Tiffins &amp; Indo-Chinese · Hafeezpet, Hyderabad</div>
+    <div class="legacy">A family legacy of <b>50+ years</b> in food</div>
+  </div>
+
+  <div class="stage" id="heroStage">
+    <div class="glow" aria-hidden="true"></div>
+    <svg class="rangoli" id="rangoli" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+  </div>
+  <div class="dishname" id="heroName" aria-live="polite"></div>
+  <div class="hint" aria-hidden="true"><svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#d9b44a" stroke-width="1.5"><path d="M1 6h20M16 1l5 5-5 5M6 1L1 6l5 5"/></svg>Drag the plate · tap any tiffin for 360°</div>
+  <div class="plaque">OPENING SOON</div>
+
+  <div class="strip" aria-label="All our tiffins"><div class="row" id="strip"></div></div>
+</header>
+
+<main>
+<section id="tiffins">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kick">The tiffin table</div>
+      <h2>Every plate, all the way round</h2>
+      <p>Tap a tiffin to bring it close. Drag to turn it, tilt it, and look at every crisp edge.</p>
+    </div>
+    <div class="filters" id="filters" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="promise" class="silk">
+  <div class="wrap">
+    <div class="head reveal"><div class="kick">The Bhaavam promise</div><h2>Our word, on every plate</h2><p>Fifty years of feeding families taught us one thing: people come back for food they can trust.</p></div>
+    <div class="promise" id="promiseEl"></div>
+    <div class="seal reveal">
+      <div class="sealmark"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="#d9b44a" stroke-width="1.5"/><circle cx="60" cy="60" r="34" fill="none" stroke="#d9b44a" stroke-width="1"/><g class="ring"><text fill="#f6e08a" font-family="Cinzel" font-size="9" letter-spacing="1"><textPath href="#cp" textLength="270" lengthAdjust="spacing">MADE WITH FEELING · 50+ YEARS OF TRUST ·</textPath></text></g><text x="60" y="66" text-anchor="middle" fill="#fff" font-family="Cinzel" font-size="18" font-weight="600">భావం</text></svg></div>
+      <p class="serif">“If it is not good enough for our own family, it will never reach your plate.”</p>
+      <span>The Bhaavam family</span>
+      <div class="btns" style="max-width:420px;margin:18px auto 0;grid-template-columns:1fr 1fr"><a class="btn gold" href="#menu">See the menu</a><a class="btn wa" data-act="wa" href="#">Order on WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="signature">
+  <div class="wrap">
+    <div class="head reveal"><div class="kick">Chef's signatures</div><h2>The plates we are proudest of</h2><p>Our master chefs' own favourites. Order one and you'll see why.</p></div>
+    <div class="sigs" id="sigsEl"></div>
+    <div class="reviews reveal" id="reviewsEl"></div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kick">Menu &amp; prices</div>
+      <h2>The morning menu</h2>
+      <p>Honest Hafeezpet prices. Every tiffin comes with hot sambar and fresh chutneys.</p>
+    </div>
+    <div class="menu reveal">
+      <div class="cols" id="menuCols"></div>
+      <div class="note"><b>Indicative prices.</b> Final prices will be confirmed when we open.</div>
+    </div>
+  </div>
+</section>
+
+<section id="combos" class="silk">
+  <div class="wrap">
+    <div class="head reveal"><div class="kick">Morning combos</div><h2>Tiffin, the full experience</h2><p>Our favourite pairings, with filter coffee to finish. Add one to your plate in a tap.</p></div>
+    <div class="combos" id="combosEl"></div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <div class="reveal"><div class="arch"><img src="img/breakfast.webp" alt="Idli, medu vada, coconut chutney and tomato chutney on a steel plate" loading="lazy" width="960" height="960"></div></div>
+    <div class="reveal">
+      <div class="head" style="text-align:left;margin-bottom:0"><div class="kick">Our story</div><h2>Made with feeling</h2></div>
+      <p class="lead">Bhaavam means feeling. For over 50 years our family has fed people, and we believe every tiffin should taste like it was made just for you.</p>
+      <p>Mornings in Hyderabad begin at the tiffin centre: the hiss of batter on a hot tawa, sambar bubbling in a big brass pot, filter coffee poured from high so it froths. Bhaavam brings that morning to Hafeezpet, with recipes from home kitchens across Andhra, Telangana, Karnataka and Tamil Nadu.</p>
+      <p>Every item is made by our master chefs, cooks who have spent their lives at the tawa and the idli steamer. They grind the batter fresh, make the chutneys every morning and cook every dosa to order. Simple food, made the slow way, and served warm.</p>
+      <div class="stats"><div class="stat"><b class="foil">50+</b><span>Years in food</span></div><div class="stat"><b class="foil">Master</b><span>Chefs at every tawa</span></div><div class="stat"><b class="foil">20</b><span>Classic tiffins</span></div><div class="stat"><b class="foil">Fresh</b><span>Every morning</span></div></div>
+      <div class="pillars" id="pillars"></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="head reveal"><div class="kick">Visit &amp; order</div><h2>Come hungry</h2></div>
+    <div class="visit">
+      <div class="box reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Tiffin timings</h3>
+        <div id="times"></div>
+        <span class="tbd">Timings to be confirmed</span>
+      </div>
+      <div class="box reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+        <h3>Find us</h3>
+        <p id="addr" style="color:#dfe7df"></p>
+        <span class="tbd">Exact address coming soon</span>
+        <div class="btns" style="margin-top:16px"><a class="btn line" id="mapBtn" target="_blank" rel="noopener">Open in Maps</a></div>
+      </div>
+      <div class="box reveal">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div>
+        <h3>Order &amp; delivery</h3>
+        <p style="color:#dfe7df;margin-bottom:12px">Order ahead for parcels, early-morning orders and office breakfasts.</p>
+        <div class="btns">
+          <a class="btn gold" data-act="call" href="#">Call Bhaavam</a>
+          <a class="btn wa" data-act="wa" href="#">Order on WhatsApp</a>
+        </div>
+        <div class="dl" id="apps"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="#top">BHAAVAM</a>
+    <div class="tag foil" style="font:600 11px Cinzel,serif;letter-spacing:.3em;margin-top:8px">WHERE FLAVOURS MEET FEELINGS</div>
+    <div class="diya" aria-hidden="true"><span class="flame"></span><svg viewBox="0 0 74 30"><defs><linearGradient id="dg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6dc84"/><stop offset="1" stop-color="#8a5f12"/></linearGradient></defs><path d="M2 4h70C68 22 52 29 37 29S6 22 2 4z" fill="url(#dg)"/><ellipse cx="37" cy="4" rx="35" ry="3.5" fill="#5a3c08"/></svg></div>
+    <div class="wish script foil">Warm wishes from the Bhaavam family</div>
+    <div class="small">South Indian Tiffins · Hafeezpet, Hyderabad · Opening soon</div>
+    <details>
+      <summary>Photo credits: free-licensed images from Wikimedia Commons (tap to see all)</summary>
+      <ol id="credits"></ol>
+      <p style="margin-top:10px">Photos were cropped to fit the plates. Licences: CC BY / CC BY-SA, see each link. Full list in CREDITS.md.</p>
+    </details>
+    <div class="small">© <span id="yr"></span> Bhaavam</div>
+  </div>
+</footer>
+
+<div class="bar" id="bar">
+  <a href="#" data-act="call"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+  <button class="mid" id="plateBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="14" rx="9" ry="5"/><path d="M8 9c0-2 1-3 1-5M12 9c0-2 1-3 1-5M16 9c0-2-1-3-1-5"/></svg><em id="plateLbl">My plate</em></button>
+  <a href="#" data-act="wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+</div>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Tiffin 360 degree view">
+  <div class="vtop">
+    <span class="vbadge">360° · drag to turn</span>
+    <button class="round" id="vclose" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="vbody">
+    <div>
+      <div class="vstage" id="vstage"><div class="glow" aria-hidden="true"></div></div>
+      <div class="vctrl">
+        <button id="vSpin" class="on">Auto-spin</button>
+        <button id="vTop">Top view</button>
+        <button id="vTable" class="on">Table view</button>
+      </div>
+    </div>
+    <div class="vinfo" id="vinfo"></div>
+  </div>
+</div>
+<div class="tray" id="tray" role="dialog" aria-modal="true" aria-label="My plate">
+  <div class="scrim" id="trayScrim"></div>
+  <div class="sheet"><div class="grab"></div><h3>My plate</h3><div id="trayList"></div>
+    <div class="total" id="trayTotal"></div>
+    <div class="btns"><a class="btn wa" data-act="wa" id="trayWa" href="#">Send order on WhatsApp</a><button class="btn line" id="trayClose">Keep browsing</button></div>
+    <p class="note" style="margin-top:12px">Indicative prices. Pay at the counter or on pickup.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* =====================================================================
+   EDIT HERE: everything the owner may want to change is in this block.
+   Prices are indicative (typical Hafeezpet / Chanda Nagar tiffin centres,
+   Dec 2026). Change a number and save; the site updates everywhere.
+   ===================================================================== */
+const SITE = {
+  phone: "",            // e.g. "+919876543210" (leave empty until ready)
+  whatsapp: "",         // e.g. "919876543210" (country code, no +)
+  ownDelivery: "Free home delivery within 3 km of Hafeezpet", // own delivery note (orders via call/WhatsApp)
+  /* Delivery apps and social pages: paste links; empty ones say "coming soon" */
+  zomato: "", swiggy: "", magicpin: "", ondc: "",
+  instagram: "", facebook: "", youtube: "", googleReviews: "",
+  area: "Hafeezpet, Hyderabad, Telangana",
+  address: "",          // full street address once confirmed
+  mapsQuery: "Hafeezpet, Hyderabad",
+  timings: [
+    ["Morning tiffin", "6:30 AM – 11:30 AM"],
+    ["Evening tiffin", "5:00 PM – 10:00 PM"],
+    ["Open", "All 7 days"]
+  ]
+};
+
+/* cat: idli | dosa | classic | snack | side | drink.
+   price: ₹ number (null = served free with every tiffin). hot: adds steam. */
+const TIFFINS = [
+  {id:"idli",name:"Idli",te:"ఇడ్లీ",cat:"idli",price:50,unit:"4 pcs",hot:1,img:"idli",
+   desc:"Pillow-soft steamed rice and urad dal cakes, so light they melt. Served with hot sambar and coconut chutney.",pairs:["Sambar","Coconut chutney","Ghee + podi"]},
+  {id:"vada",name:"Medu Vada",te:"గారెలు",cat:"idli",price:50,unit:"2 pcs",hot:1,img:"vada",
+   desc:"Golden urad dal doughnuts, crunchy outside and fluffy inside, with black pepper, ginger and curry leaves.",pairs:["Sambar","Coconut chutney"]},
+  {id:"plain-dosa",name:"Plain Dosa",te:"దోశ",cat:"dosa",price:60,unit:"",hot:1,img:"plain-dosa",
+   desc:"Thin, golden fermented rice crêpe cooked on a hot iron tawa until it crackles.",pairs:["Coconut chutney","Tomato chutney","Sambar"]},
+  {id:"masala-dosa",name:"Masala Dosa",te:"మసాలా దోశ",cat:"dosa",price:80,unit:"",hot:1,img:"masala-dosa",
+   desc:"A crisp dosa wrapped around buttery potato masala with onion, mustard seeds and curry leaves.",pairs:["Sambar","Coconut chutney","Red chutney"]},
+  {id:"onion-dosa",name:"Onion Dosa",te:"ఉల్లి దోశ",cat:"dosa",price:70,unit:"",hot:1,img:"onion-dosa",
+   desc:"Lacy dosa covered with chopped onion, green chilli and coriander, roasted until sweet and smoky.",pairs:["Peanut chutney","Sambar"]},
+  {id:"rava-dosa",name:"Rava Dosa",te:"రవ్వ దోశ",cat:"dosa",price:80,unit:"",hot:1,img:"rava-dosa",
+   desc:"Semolina dosa poured thin into a crisp, lacy net with cumin, pepper and cashew.",pairs:["Tomato chutney","Coconut chutney"]},
+  {id:"ghee-roast",name:"Ghee Roast",te:"నెయ్యి రోస్ట్",cat:"dosa",price:100,unit:"",hot:1,img:"ghee-roast",
+   desc:"Our tallest dosa, roasted slowly in pure ghee until it is glassy, golden and smells wonderful.",pairs:["Sambar","Coconut chutney"]},
+  {id:"pesarattu",name:"Pesarattu",te:"పెసరట్టు",cat:"dosa",price:70,unit:"",hot:1,img:"pesarattu",
+   desc:"Andhra's green moong dal dosa with ginger, chilli and onion. Order it MLA style, folded around upma.",pairs:["Ginger chutney","Upma (MLA)"]},
+  {id:"upma",name:"Upma",te:"ఉప్మా",cat:"classic",price:50,unit:"",hot:1,img:"upma",
+   desc:"Fluffy roasted semolina tempered with mustard, urad dal, ginger, vegetables and a spoon of ghee.",pairs:["Coconut chutney","Ginger chutney"]},
+  {id:"pongal",name:"Ven Pongal",te:"పొంగలి",cat:"classic",price:60,unit:"",hot:1,img:"pongal",
+   desc:"Creamy rice and moong dal cooked soft with ghee, black pepper, cumin and cashews.",pairs:["Sambar","Coconut chutney"]},
+  {id:"puri",name:"Puri with Curry",te:"పూరీ",cat:"classic",price:60,unit:"3 pcs",hot:1,img:"puri",
+   desc:"Puris that puff up golden, served hot with a mild potato curry.",pairs:["Potato curry"]},
+  {id:"uttapam",name:"Uttapam",te:"ఊతప్పం",cat:"dosa",price:70,unit:"",hot:1,img:"uttapam",
+   desc:"A thick, soft dosa topped with onion, tomato, chilli and coriander, crisp on the bottom.",pairs:["Tomato chutney","Sambar"]},
+  {id:"mysore-bonda",name:"Mysore Bonda",te:"మైసూర్ బోండా",cat:"snack",price:50,unit:"4 pcs",hot:1,img:"mysore-bonda",
+   desc:"Big golden fritters, crisp outside and cloud-soft inside, with coconut bits and curry leaves.",pairs:["Coconut chutney","Peanut chutney"]},
+  {id:"punugulu",name:"Punugulu",te:"పునుగులు",cat:"snack",price:40,unit:"plate",hot:1,img:"punugulu",
+   desc:"Hyderabad's favourite evening snack: little crunchy fritters made from dosa batter.",pairs:["Peanut chutney","Ginger chutney"]},
+  {id:"coconut-chutney",name:"Coconut Chutney",te:"కొబ్బరి చట్నీ",cat:"side",price:null,img:"coconut-chutney",
+   desc:"Fresh coconut ground with roasted chana dal and green chilli, finished with mustard and curry leaves.",pairs:["Idli","Dosa","Vada"]},
+  {id:"tomato-chutney",name:"Tomato Chutney",te:"టమాటా చట్నీ",cat:"side",price:null,img:"tomato-chutney",
+   desc:"Tangy, spicy chutney of slow-cooked tomatoes and red chillies.",pairs:["Dosa","Uttapam"]},
+  {id:"peanut-chutney",name:"Peanut Chutney",te:"పల్లీ చట్నీ",cat:"side",price:null,img:"peanut-chutney",
+   desc:"Roasted groundnuts ground creamy with tamarind and chilli. A Telugu breakfast classic.",pairs:["Dosa","Punugulu"]},
+  {id:"ginger-chutney",name:"Ginger Chutney",te:"అల్లం చట్నీ",cat:"side",price:null,img:"ginger-chutney",
+   desc:"Sweet, hot and tangy allam chutney with jaggery and tamarind. The perfect partner for pesarattu.",pairs:["Pesarattu","Upma"]},
+  {id:"sambar",name:"Sambar",te:"సాంబార్",cat:"side",price:null,hot:1,img:"sambar",
+   desc:"Toor dal simmered with vegetables, tamarind and our own roasted sambar powder. Refills are free.",pairs:["Idli","Vada","Pongal"]},
+  {id:"filter-coffee",name:"Filter Coffee",te:"ఫిల్టర్ కాఫీ",cat:"drink",price:30,unit:"",hot:1,img:"filter-coffee",
+   desc:"Strong decoction with chicory and frothy hot milk, poured between tumbler and dabara.",pairs:["Any tiffin"]},
+  {id:"hakka-noodles",name:"Veg Hakka Noodles",te:"వెజ్ నూడుల్స్",cat:"chinese",price:120,unit:"",hot:1,img:"hakka-noodles",
+   desc:"Wok-tossed noodles with crunchy cabbage, carrot, capsicum and spring onion, full of smoky wok flavour.",pairs:["Gobi Manchurian","Schezwan sauce"]},
+  {id:"schezwan-rice",name:"Schezwan Fried Rice",te:"షెజ్వాన్ రైస్",cat:"chinese",price:130,unit:"",hot:1,img:"schezwan-rice",
+   desc:"Fluffy rice fired up with our house Schezwan sauce, garlic and fresh vegetables.",pairs:["Veg Manchurian gravy"]},
+  {id:"gobi-manchurian",name:"Gobi Manchurian",te:"గోబీ మంచూరియా",cat:"chinese",price:130,unit:"",hot:1,img:"gobi-manchurian",
+   desc:"Crispy cauliflower florets tossed in a glossy, spicy, tangy Manchurian sauce. Hyderabad's favourite.",pairs:["Fried rice","Noodles"]},
+  {id:"veg-manchurian",name:"Veg Manchurian",te:"వెజ్ మంచూరియా",cat:"chinese",price:130,unit:"",hot:1,img:"veg-manchurian",
+   desc:"Soft vegetable dumplings in a rich garlic, soy and spring onion gravy.",pairs:["Fried rice","Noodles"]},
+  {id:"paneer-manchurian",name:"Paneer Manchurian",te:"పనీర్ మంచూరియా",cat:"chinese",price:170,unit:"",hot:1,img:"paneer-manchurian",
+   desc:"Golden paneer cubes with capsicum, onion and green chilli in a spicy Indo-Chinese sauce.",pairs:["Fried rice","Noodles"]}
+];
+
+/* Chef's signatures: the dishes the chefs are proudest of */
+const SIGNATURES = [
+  {id:"ghee-roast",note:"Roasted slowly in pure ghee for that glassy, golden crunch."},
+  {id:"pesarattu",note:"Andhra-style, served MLA way with upma inside and ginger chutney."},
+  {id:"pongal",note:"Soft, peppery and rich with ghee. A temple-style recipe from our family."},
+  {id:"gobi-manchurian",note:"Our Hyderabad-style Indo-Chinese, crisp and saucy."}
+];
+
+/* Real customer reviews only (e.g. from tasting days). Leave empty until you have them.
+   Example: {name:"Ravi K.", text:"Best ghee roast in Hafeezpet!", dish:"Ghee Roast"} */
+const REVIEWS = [];
+
+/* Menu-only items (no photo) */
+const EXTRA = [
+  {name:"Idli + Vada", sub:"2 idli · 1 vada", price:60, cat:"idli"},
+  {name:"Ghee Karam Idli", sub:"with podi", price:70, cat:"idli"},
+  {name:"Karam Dosa", sub:"Andhra red chutney", price:70, cat:"dosa"},
+  {name:"MLA Pesarattu", sub:"pesarattu with upma", price:100, cat:"dosa"},
+  {name:"Extra sambar bowl", sub:"for parcels", price:20, cat:"drink"},
+  {name:"Tea", sub:"", price:20, cat:"drink"}
+];
+/* Morning combos: items are tiffin ids */
+const COMBOS = [
+  {id:"classic",name:"The Classic",items:["idli","vada","filter-coffee"],sub:"2 idli · 1 vada · filter coffee",price:110},
+  {id:"andhra",name:"Andhra Morning",items:["pesarattu","upma","filter-coffee"],sub:"MLA pesarattu · filter coffee",price:125},
+  {id:"dosa",name:"Dosa Lover",items:["masala-dosa","sambar","filter-coffee"],sub:"Masala dosa · sambar · filter coffee",price:105}
+];
+/* ======================= end of editable block ======================= */
+
+const CREDITS = [{"k": "idli", "f": "\"Idly\".jpg", "a": "Thamizhpparithi Maari", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:%22Idly%22.jpg"}, {"k": "vada", "f": "Aesthetic Medu Vadai.jpg", "a": "Thamizhpparithi Maari", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Aesthetic_Medu_Vadai.jpg"}, {"k": "plain-dosa", "f": "Dosa Classic.jpg", "a": "Prakrutim", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Dosa_Classic.jpg"}, {"k": "masala-dosa", "f": "Masala Dosa 2023.jpg", "a": "Yakshitha", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg"}, {"k": "onion-dosa", "f": "Onion Dosey.jpg", "a": "NinadMysuru", "l": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "s": "https://commons.wikimedia.org/wiki/File:Onion_Dosey.jpg"}, {"k": "rava-dosa", "f": "Rava Dosa 1.jpg", "a": "Maharana7573", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Rava_Dosa_1.jpg"}, {"k": "ghee-roast", "f": "A Crispy Dosa.jpg", "a": "Smart Specky", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:A_Crispy_Dosa.jpg"}, {"k": "pesarattu", "f": "Pesarattu and Ginger chutney.jpg", "a": "ukanda", "l": "CC BY 2.0", "lu": "https://creativecommons.org/licenses/by/2.0", "s": "https://commons.wikimedia.org/wiki/File:Pesarattu_and_Ginger_chutney.jpg"}, {"k": "upma", "f": "Bowl of delicious upma (6005013773).jpg", "a": "Upendra Kanda", "l": "CC BY 2.0", "lu": "https://creativecommons.org/licenses/by/2.0", "s": "https://commons.wikimedia.org/wiki/File:Bowl_of_delicious_upma_(6005013773).jpg"}, {"k": "pongal", "f": "Pongal with chatni.jpg", "a": "Dhivya Bharathi Official", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Pongal_with_chatni.jpg"}, {"k": "puri", "f": "Fluffy Poori (cropped).JPG", "a": "Vidyascooking", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Fluffy_Poori_(cropped).JPG"}, {"k": "uttapam", "f": "Mini Uttappam.jpg", "a": "Ramesh NG", "l": "CC BY-SA 2.0", "lu": "https://creativecommons.org/licenses/by-sa/2.0", "s": "https://commons.wikimedia.org/wiki/File:Mini_Uttappam.jpg"}, {"k": "mysore-bonda", "f": "Mysuru Bonda.jpg", "a": "Nitinshrinivas", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Mysuru_Bonda.jpg"}, {"k": "punugulu", "f": "Punugulu1.JPG", "a": "Balajijagadesh", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Punugulu1.JPG"}, {"k": "coconut-chutney", "f": "Coconut Chutney.jpg", "a": "Charles Haynes from Bangalore, India", "l": "CC BY-SA 2.0", "lu": "https://creativecommons.org/licenses/by-sa/2.0", "s": "https://commons.wikimedia.org/wiki/File:Coconut_Chutney.jpg"}, {"k": "tomato-chutney", "f": "Tomato Chutny.jpg", "a": "Samphotography", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Tomato_Chutny.jpg"}, {"k": "peanut-chutney", "f": "Coconut Peanut chutney.jpg", "a": "Yakshitha", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Coconut_Peanut_chutney.jpg"}, {"k": "ginger-chutney", "f": "More pesarattu and ginger chutney (1861384397).jpg", "a": "Upendra Kanda", "l": "CC BY 2.0", "lu": "https://creativecommons.org/licenses/by/2.0", "s": "https://commons.wikimedia.org/wiki/File:More_pesarattu_and_ginger_chutney_(1861384397).jpg"}, {"k": "sambar", "f": "Pumpkin sambar.JPG", "a": "Kalaiselvi Murugesan", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Pumpkin_sambar.JPG"}, {"k": "filter-coffee", "f": "Filter Kaapi.jpg", "a": "Rohitvalecha", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Filter_Kaapi.jpg"}, {"k": "breakfast", "f": "Breakfast South India.jpg", "a": "Harsha K R from Bangalore, India", "l": "CC BY-SA 2.0", "lu": "https://creativecommons.org/licenses/by-sa/2.0", "s": "https://commons.wikimedia.org/wiki/File:Breakfast_South_India.jpg"}, {"k": "hakka-noodles", "f": "Hakka Noodles.JPG", "a": "Aparna Balasubramanian", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Hakka_Noodles.JPG"}, {"k": "schezwan-rice", "f": "Schezwan fried rice.jpg", "a": "Thamizhpparithi Maari", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Schezwan_fried_rice.jpg"}, {"k": "gobi-manchurian", "f": "Gobi Manchurian.jpg", "a": "Harsha K R from Bangalore, India", "l": "CC BY-SA 2.0", "lu": "https://creativecommons.org/licenses/by-sa/2.0", "s": "https://commons.wikimedia.org/wiki/File:Gobi_Manchurian.jpg"}, {"k": "veg-manchurian", "f": "Manchurian.jpg", "a": "Mahato Rohit", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:Manchurian.jpg"}, {"k": "paneer-manchurian", "f": "PannerManchurian.JPG", "a": "Ranjith Kumar", "l": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "s": "https://commons.wikimedia.org/wiki/File:PannerManchurian.JPG"}];
+const CATS = [["all","All"],["idli","Idli & Vada"],["dosa","Dosas"],["classic","Classics"],["snack","Snacks"],["chinese","Indo-Chinese"],["side","Chutneys & Sambar"],["drink","Coffee"]];
+const MENU_GROUPS = [["idli","Idli & Vada"],["dosa","Dosa & Pesarattu"],["classic","Morning classics"],["snack","Snacks"],["chinese","Indo-Chinese · evenings"],["drink","Coffee & more"]];
+const $ = (s,el=document)=>el.querySelector(s);
+const rupee = p => p==null ? "with every tiffin" : "₹"+p;
+
+/* ---------- plate factory ---------- */
+function plate(t,{size="",auto=true,dur=24,tilt=48,lazy=true,steam=false}={}){
+  const el=document.createElement("div");
+  el.className="plate"+(auto?" auto":"")+(t.hot&&steam?" hot":"");
+  el.style.setProperty("--dur",dur+"s"); el.style.setProperty("--tilt",tilt+"deg");
+  el.innerHTML=`<div class="shadow"></div><div class="tilt"><div class="spin"><div class="rim"></div><div class="food"><img alt="${t.name}" src="img/${t.img}${size}.webp" ${lazy?'loading="lazy"':''} decoding="async" width="${size?480:960}" height="${size?480:960}"></div></div></div><div class="spec"></div>${steam?'<div class="steam"><i></i><i></i><i></i></div>':''}`;
+  return el;
+}
+
+/* ---------- hero ---------- */
+const HERO_SEQ=["idli","masala-dosa","vada","pesarattu","ghee-roast","gobi-manchurian","pongal","filter-coffee","hakka-noodles","uttapam","mysore-bonda"];
+const byId=Object.fromEntries(TIFFINS.map(t=>[t.id,t]));
+const heroStage=$("#heroStage"); let heroIdx=0, heroPlate, heroTimer;
+function setHero(i){
+  heroIdx=(i+HERO_SEQ.length)%HERO_SEQ.length; const t=byId[HERO_SEQ[heroIdx]];
+  const np=plate(t,{dur:26,tilt:44,lazy:false,steam:true}); np.style.position="absolute"; np.style.inset="0";
+  if(heroPlate){const old=heroPlate; heroStage.insertBefore(np,old); old.classList.add("out"); setTimeout(()=>old.remove(),1000);} else heroStage.appendChild(np);
+  attachDrag(np,{hero:true});
+  heroPlate=np; np.onclick=()=>{ if(!np._dragged) openViewer(t.id); };
+  $("#heroName").innerHTML=`<div class="fade"><b>${t.name}</b><small>${t.te} · ${t.price?("₹"+t.price):""}</small></div>`;
+  // preload next
+  const n=byId[HERO_SEQ[(heroIdx+1)%HERO_SEQ.length]]; const im=new Image(); im.src=`img/${n.img}.webp`;
+}
+function heroLoop(){clearInterval(heroTimer);heroTimer=setInterval(()=>setHero(heroIdx+1),5200)}
+
+/* ---------- drag to rotate (hero + viewer) ---------- */
+function attachDrag(el,opt={}){
+  const spin=$(".spin",el); let down=false,x0=0,y0=0,ang=0,vel=0,last=0,raf,tilt=parseFloat(el.style.getPropertyValue("--tilt"))||48;
+  el._state={get ang(){return ang},set ang(v){ang=v}};
+  const readAngle=()=>{const m=getComputedStyle(spin).transform; if(m&&m!=="none"){const v=new DOMMatrix(m); return Math.atan2(v.b,v.a)*180/Math.PI;} return ang;};
+  el.addEventListener("pointerdown",e=>{down=true;el._dragged=false;x0=e.clientX;y0=e.clientY;ang=readAngle();el.classList.remove("auto");spin.style.transform=`rotateZ(${ang}deg)`;cancelAnimationFrame(raf);last=performance.now();if(opt.hero)clearInterval(heroTimer);});
+  window.addEventListener("pointermove",e=>{ if(!down)return; const dx=e.clientX-x0, dy=e.clientY-y0;
+    if(Math.abs(dx)>4)el._dragged=true; const now=performance.now(); vel=dx*0.5/Math.max(1,now-last)*16; last=now;
+    ang+=dx*0.5; x0=e.clientX; spin.style.transform=`rotateZ(${ang}deg)`;
+    if(opt.viewer&&Math.abs(dy)>0&&e.pointerType!=="touch"){tilt=Math.max(0,Math.min(66,tilt-dy*0.25));y0=e.clientY;el.style.setProperty("--tilt",tilt+"deg");}
+  },{passive:true});
+  const up=()=>{ if(!down)return; down=false;
+    const coast=()=>{vel*=0.95; ang+=vel; spin.style.transform=`rotateZ(${ang}deg)`; if(Math.abs(vel)>0.05) raf=requestAnimationFrame(coast); else resume();};
+    const resume=()=>{ if(opt.viewer&&!viewerAuto) return; // continue auto spin from current angle
+      spin.style.transform="";spin.style.animation="none";el.classList.add("auto");spin.offsetWidth;spin.style.animation="";spin.style.animationDelay=(-(((ang%360)+360)%360)/360*parseFloat(el.style.getPropertyValue("--dur")))+"s";
+      if(opt.hero)heroLoop();};
+    raf=requestAnimationFrame(coast);
+  };
+  window.addEventListener("pointerup",up); window.addEventListener("pointercancel",up);
+  el._setTilt=v=>{tilt=v;el.style.setProperty("--tilt",v+"deg")};
+}
+
+/* ---------- strip + grid ---------- */
+function buildStrip(){
+  const row=$("#strip"); const items=TIFFINS.concat(TIFFINS);
+  items.forEach((t,i)=>{const b=document.createElement("button");b.className="chip";b.setAttribute("aria-label",t.name+", 360 view");if(i>=TIFFINS.length)b.setAttribute("aria-hidden","true"),b.tabIndex=-1;
+    b.appendChild(plate(t,{size:"-s",dur:14+(i%5)*2,tilt:40}));b.insertAdjacentHTML("beforeend",`<span>${t.name}</span>`);b.onclick=()=>openViewer(t.id);row.appendChild(b);});
+}
+function buildGrid(){
+  const g=$("#grid");
+  TIFFINS.forEach((t,i)=>{const c=document.createElement("article");c.className="card reveal";c.dataset.cat=t.cat;c.tabIndex=0;c.setAttribute("role","button");c.setAttribute("aria-label",`${t.name}, ${rupee(t.price)}. Open 360 view`);
+    c.innerHTML=`<span class="deg">360°</span>${SIGNATURES.some(x=>x.id===t.id)?'<span class="sigb">Signature</span>':''}`;c.appendChild(plate(t,{size:"-s",dur:20+(i%4)*3,tilt:46}));
+    c.insertAdjacentHTML("beforeend",`<h3>${t.name}</h3><div class="te">${t.te}</div><div class="pr">${t.price==null?'<small>Free with every tiffin</small>':'₹'+t.price+(t.unit?` <small>· ${t.unit}</small>`:'')}</div>${t.price!=null?`<button class="add" data-add="${t.id}" aria-label="Add ${t.name} to my plate">+ Add</button>`:''}`);
+    c.onclick=e=>{if(!e.target.closest('[data-add]'))openViewer(t.id)}; c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openViewer(t.id)}};
+    g.appendChild(c);});
+  const f=$("#filters");
+  CATS.forEach(([k,l],i)=>{const b=document.createElement("button");b.textContent=l;b.setAttribute("role","tab");if(!i)b.classList.add("on");
+    b.onclick=()=>{[...f.children].forEach(x=>x.classList.remove("on"));b.classList.add("on");
+      document.querySelectorAll(".card").forEach(c=>c.classList.toggle("hide",k!=="all"&&c.dataset.cat!==k));};f.appendChild(b);});
+}
+
+/* ---------- menu ---------- */
+function buildMenu(){
+  const cols=$("#menuCols");
+  MENU_GROUPS.forEach(([k,l])=>{const items=TIFFINS.filter(t=>t.cat===k).map(t=>({name:t.name,sub:t.unit||"",price:t.price})).concat(EXTRA.filter(e=>e.cat===k));
+    if(!items.length)return; const d=document.createElement("div");
+    d.innerHTML=`<h4>${l.toUpperCase()}</h4>`+items.map(i=>`<div class="mi"><span class="n">${i.name}${i.sub?`<small>${i.sub}</small>`:''}</span><span class="dots"></span><span class="p">₹${i.price}</span></div>`).join("");
+    cols.appendChild(d);});
+  const d=document.createElement("div");
+  d.innerHTML=`<h4>ALWAYS ON THE SIDE</h4>`+TIFFINS.filter(t=>t.cat==="side").map(t=>`<div class="mi"><span class="n">${t.name}</span><span class="dots"></span><span class="p" style="font-weight:500;font-size:13px">Free</span></div>`).join("");
+  cols.appendChild(d);
+}
+
+/* ---------- viewer ---------- */
+const viewer=$("#viewer"); let vIdx=0, vPlate, viewerAuto=true, lastFocus;
+function openViewer(id){
+  lastFocus=document.activeElement; vIdx=TIFFINS.findIndex(t=>t.id===id); renderViewer();
+  viewer.classList.add("open"); document.body.style.overflow="hidden"; $("#vclose").focus();
+  history.pushState({v:1},"","#"+id);
+}
+function closeViewer(fromPop){ if(!viewer.classList.contains("open"))return; viewer.classList.remove("open"); document.body.style.overflow="";
+  if(vPlate){vPlate.remove();vPlate=null} if(!fromPop&&history.state&&history.state.v)history.back(); lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true});}
+function renderViewer(){
+  const t=TIFFINS[vIdx]; const st=$("#vstage"); if(vPlate)vPlate.remove();
+  const tilt=$("#vTop").classList.contains("on")?0:52;
+  vPlate=plate(t,{dur:30,tilt,lazy:false,auto:viewerAuto,steam:true}); st.appendChild(vPlate); attachDrag(vPlate,{viewer:true});
+  const msg=encodeURIComponent(`Hi Bhaavam! I'd like to order: ${t.name}`);
+  $("#vinfo").innerHTML=`<div class="fade"><div class="te">${t.te}</div><h2>${t.name}</h2><p>${t.desc}</p>
+    <div class="vprice">${t.price==null?'Free <small>with every tiffin</small>':'₹'+t.price+(t.unit?` <small>${t.unit}</small>`:'')+' <small>· indicative</small>'}</div>
+    <div class="pairs">${t.pairs.map(p=>`<span>${p}</span>`).join("")}</div>
+    <div class="btns" style="max-width:420px;margin:0 auto">${t.price!=null?`<button class="btn gold" data-add="${t.id}">Add to my plate · ₹${t.price}</button>`:''}<a class="btn wa" data-act="wa" data-msg="${msg}" href="#">Order on WhatsApp</a></div>
+    <div class="vnav"><button class="round" id="vprev" aria-label="Previous tiffin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <span style="align-self:center;font-size:12px;color:var(--muted);min-width:60px;text-align:center">${vIdx+1} / ${TIFFINS.length}</span>
+    <button class="round" id="vnext" aria-label="Next tiffin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div></div>`;
+  $("#vprev").onclick=()=>{vIdx=(vIdx-1+TIFFINS.length)%TIFFINS.length;renderViewer()};
+  $("#vnext").onclick=()=>{vIdx=(vIdx+1)%TIFFINS.length;renderViewer()};
+  history.replaceState(history.state,"","#"+t.id);
+}
+$("#vclose").onclick=()=>closeViewer();
+window.addEventListener("popstate",()=>closeViewer(true));
+document.addEventListener("keydown",e=>{ if(!viewer.classList.contains("open"))return;
+  if(e.key==="Escape")closeViewer(); if(e.key==="ArrowRight")$("#vnext").click(); if(e.key==="ArrowLeft")$("#vprev").click();});
+$("#vSpin").onclick=e=>{viewerAuto=!viewerAuto;e.currentTarget.classList.toggle("on",viewerAuto);
+  const sp=$(".spin",vPlate); if(viewerAuto){sp.style.transform="";vPlate.classList.add("auto")}else{const m=new DOMMatrix(getComputedStyle(sp).transform);sp.style.transform=`rotateZ(${Math.atan2(m.b,m.a)*180/Math.PI}deg)`;vPlate.classList.remove("auto")}};
+$("#vTop").onclick=()=>{$("#vTop").classList.add("on");$("#vTable").classList.remove("on");vPlate._setTilt(0)};
+$("#vTable").onclick=()=>{$("#vTable").classList.add("on");$("#vTop").classList.remove("on");vPlate._setTilt(52)};
+/* swipe on viewer info area to change dish */
+(()=>{let sx=null;const inf=$("#vinfo");inf.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
+  inf.addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)(dx<0?$("#vnext"):$("#vprev")).click();sx=null});})();
+
+/* ---------- call / whatsapp ---------- */
+document.addEventListener("click",e=>{const sn=e.target.closest("[data-soon]");if(sn){e.preventDefault();toast(`${sn.dataset.soon}: coming soon, we open shortly!`);return}
+  const a=e.target.closest("[data-act]");if(!a)return;
+  const act=a.dataset.act;
+  if(act==="call"){ if(SITE.phone){a.href="tel:"+SITE.phone;return;} }
+  if(act==="wa"){ if(SITE.whatsapp){a.href=`https://wa.me/${SITE.whatsapp}?text=${a.dataset.msg||encodeURIComponent("Hi Bhaavam!")}`;a.target="_blank";a.rel="noopener";return;} }
+  e.preventDefault(); toast(act==="call"?"Phone number coming soon, we open shortly!":"WhatsApp ordering opens with the restaurant. Coming soon!");
+});
+let tt; function toast(m){const el=$("#toast");el.textContent=m;el.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>el.classList.remove("show"),2600)}
+
+/* ---------- decorations ---------- */
+function buildRangoli(){
+  const s=$("#rangoli"); let h="";
+  const g='stroke="#d9b44a" fill="none" stroke-width=".7"';
+  for(let r of [30,52,74,94]) h+=`<circle r="${r}" ${g} opacity=".55"/>`;
+  const petals=(n,r1,r2,w)=>{let o="";for(let i=0;i<n;i++){const a=i*360/n;o+=`<path transform="rotate(${a})" d="M0 ${-r1} C ${w} ${-(r1+r2)/2} ${w} ${-(r1+r2)/2} 0 ${-r2} C ${-w} ${-(r1+r2)/2} ${-w} ${-(r1+r2)/2} 0 ${-r1}Z" ${g}/>`;}return o;};
+  h+=petals(8,30,52,10)+petals(16,52,74,7)+petals(24,74,94,5);
+  for(let i=0;i<32;i++){const a=i*Math.PI/16;h+=`<circle cx="${(98*Math.cos(a)).toFixed(1)}" cy="${(98*Math.sin(a)).toFixed(1)}" r="1.6" fill="#d9b44a" opacity=".8"/>`;}
+  s.innerHTML=h;
+}
+function buildLights(){
+  const s=$("#lights"); const W=1000,H=90; s.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const cols=["#ffd36b","#fff1c2","#ffb347","#ffe08a"]; let h="";
+  [[10,42,0],[26,64,1]].forEach(([y0,sag,k])=>{
+    let d=`M0 ${y0}`; const pts=[];
+    for(let x=0;x<=W;x+=10){const seg=W/3, u=(x%seg)/seg; const y=y0+sag*4*u*(1-u)*0.5; pts.push([x,y]); d+=` L${x} ${y.toFixed(1)}`;}
+    h+=`<path d="${d}" stroke="rgba(217,180,74,.45)" stroke-width="1" fill="none" vector-effect="non-scaling-stroke"/>`;
+    pts.forEach(([x,y],i)=>{ if(i%3!==k)return; const c=cols[i%4];
+      h+=`<g class="bulb" style="animation-delay:${(i*0.37%2.6).toFixed(2)}s"><circle cx="${x}" cy="${y+3}" r="7" fill="${c}" opacity=".25"/><circle cx="${x}" cy="${y+3}" r="2.4" fill="${c}"/></g>`;});
+  });
+  s.innerHTML=h;
+}
+function buildSignatures(){
+  const el=$("#sigsEl");
+  SIGNATURES.forEach((sg,i)=>{const t=byId[sg.id];if(!t)return;const d=document.createElement("div");d.className="sig reveal";d.tabIndex=0;d.setAttribute("role","button");
+    d.innerHTML=`<span class="ribbon2">Chef's signature</span>`;d.appendChild(plate(t,{size:"",dur:22+i*3,tilt:46}));
+    d.insertAdjacentHTML("beforeend",`<h3>${t.name}</h3><p>“${sg.note}”</p><div class="pr">₹${t.price}</div>`);
+    d.onclick=()=>openViewer(t.id);d.onkeydown=e=>{if(e.key==="Enter")openViewer(t.id)};el.appendChild(d);});
+  $("#reviewsEl").innerHTML=REVIEWS.length?REVIEWS.map(r=>`<div class="rv"><div class="st">★★★★★</div><q>${r.text}</q><span>${r.name}${r.dish?' · tried '+r.dish:''}</span></div>`).join("")
+    :`<div class="rv first"><div class="st">★ ★ ★ ★ ★</div><q>Your review could be the first.</q><span>Reviews from our guests will appear here once we open.</span></div>`;
+}
+function buildPromise(){
+  const P=[["Pure ingredients","Fresh coconut, cold-pressed oils, pure ghee. No artificial colours, no shortcuts.","M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"],
+    ["Spotless kitchen","Clean, open kitchen and RO-filtered water for cooking and drinking.","M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"],
+    ["Made to order","Every dosa hits the tawa only after you order. Nothing sits waiting.","M12 7v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"],
+    ["Master chefs","Cooks with decades at the tawa, following family recipes.","M7 10a4 4 0 1 1 3-6.5A4 4 0 1 1 17 10v4H7zM7 14h10v6H7z"],
+    ["Honest prices","Fair Hafeezpet prices with unlimited sambar and chutneys.","M6 4h12M6 9h12M9 4c5 0 5 10 0 10H6l8 7"],
+    ["Hot on your plate","Served straight from the stove, fast. Your coffee stays frothy.","M5 9h11v6a5 5 0 0 1-10 0zM16 10h2a2 2 0 0 1 0 4h-2M8 3c0 2 2 2 2 4M12 3c0 2 2 2 2 4"]];
+  $("#promiseEl").innerHTML=P.map(([b,t,d])=>`<div class="pm reveal"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg></div><b>${b}</b><span>${t}</span></div>`).join("");
+}
+function buildPillars(){
+  const P=[["Stone-ground batter","fresh every morning","M4 18h16M6 18l2-9h8l2 9M9 9V6h6v3"],["Pure ghee","on every roast","M8 3h8l1 5H7zM7 8h10v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"],["Fresh chutneys","made daily","M4 12a8 8 0 0 0 16 0zM12 4v4M9 6l3-2 3 2"],["Filter coffee","brewed in brass","M5 9h11v6a5 5 0 0 1-10 0zM16 10h2a2 2 0 0 1 0 4h-2M8 3c0 2 2 2 2 4M12 3c0 2 2 2 2 4"]];
+  $("#pillars").innerHTML=P.map(([b,s,d])=>`<div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="#d9b44a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg><b>${b}</b><span>${s}</span></div>`).join("");
+}
+
+/* ---------- misc ---------- */
+function buildMisc(){
+  const r=["Opening soon","South Indian tiffins","Hafeezpet · Hyderabad","Idli · Dosa · Pesarattu · Filter coffee","Made with feeling"];
+  $("#ribbon").innerHTML=r.concat(r,r,r).map(x=>`<span>${x}</span>`).join("");
+  $("#times").innerHTML=SITE.timings.map(([a,b])=>`<div class="time"><span>${a}</span><b>${b}</b></div>`).join("");
+  $("#addr").textContent=SITE.address||SITE.area;
+  $("#mapBtn").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(SITE.address||SITE.mapsQuery);
+  $("#yr").textContent=new Date().getFullYear();
+  const lk=([k,l,c],wide)=>`<a class="btn${wide?' wide':''}" style="background:${c}" ${SITE[k]?`href="${SITE[k]}" target="_blank" rel="noopener"`:`href="#" data-soon="${l}"`}>${l}</a>`;
+  $("#apps").innerHTML=`<h4>OWN DELIVERY</h4><div class="dgrid"><a class="btn wide" style="background:linear-gradient(90deg,#8a5f12,#c99a2e)" data-act="wa" href="#">🛵 Bhaavam Home Delivery</a></div><p style="font-size:12px;color:var(--muted);margin-top:6px">${SITE.ownDelivery}. Best price, order direct.</p>
+    <h4>DELIVERY APPS</h4><div class="dgrid">${[["zomato","Zomato","#e23744"],["swiggy","Swiggy","#fc8019"],["magicpin","Magicpin","#ef1c74"],["ondc","ONDC","#1c3f94"]].map(x=>lk(x)).join("")}</div>
+    <h4>FOLLOW &amp; REVIEW</h4><div class="dgrid">${[["instagram","Instagram","linear-gradient(45deg,#f58529,#dd2a7b,#8134af)"],["facebook","Facebook","#1877f2"],["youtube","YouTube","#e62117"],["googleReviews","Google Maps","#1a73e8"]].map(x=>lk(x)).join("")}</div>`;
+  $("#credits").innerHTML=CREDITS.map(c=>`<li>${(byId[c.k]||{name:"Story photo"}).name}: <a href="${c.s}" target="_blank" rel="noopener">${c.f}</a> by ${c.a.replace(/</g,"&lt;")}, <a href="${c.lu}" target="_blank" rel="noopener">${c.l}</a></li>`).join("");
+}
+
+/* ---------- observers: reveal + pause offscreen spins ---------- */
+function observers(){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+  const po=new IntersectionObserver(es=>es.forEach(e=>e.target.querySelectorAll(".plate").forEach(p=>p.classList.toggle("paused",!e.isIntersecting))),{rootMargin:"100px"});
+  document.querySelectorAll(".card,.strip").forEach(el=>po.observe(el));
+  const nav=$("#nav"),bar=$("#bar");
+  const onScroll=()=>{const y=scrollY;nav.classList.toggle("solid",y>40);bar.classList.toggle("show",y>innerHeight*.6||cartTotals().n>0)};
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+}
+
+/* ---------- my plate (order tray) ---------- */
+const CART={}; const comboById=Object.fromEntries(COMBOS.map(c=>["combo:"+c.id,c]));
+const itemOf=k=>k.startsWith("combo:")?{name:comboById[k].name,price:comboById[k].price,img:byId[comboById[k].items[0]].img,sub:comboById[k].sub}:{name:byId[k].name,price:byId[k].price,img:byId[k].img,sub:byId[k].unit||""};
+function cartTotals(){let n=0,sum=0;for(const k in CART){n+=CART[k];sum+=CART[k]*itemOf(k).price}return{n,sum}}
+function addToCart(k,btn){CART[k]=(CART[k]||0)+1;updateCart();if(btn){btn.classList.remove("pop");void btn.offsetWidth;btn.classList.add("pop")}
+  const it=itemOf(k);toast(`${it.name} added to your plate ✦`);$("#bar").classList.add("show");}
+function updateCart(){const{n,sum}=cartTotals();$("#plateLbl").textContent=n?`${n} · ₹${sum}`:"My plate";
+  const L=$("#trayList");const keys=Object.keys(CART).filter(k=>CART[k]>0);
+  L.innerHTML=keys.length?keys.map(k=>{const it=itemOf(k);return`<div class="ti"><img src="img/${it.img}-s.webp" alt=""><div class="nm">${it.name}<small>₹${it.price}${it.sub?' · '+it.sub:''}</small></div><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Remove one">−</button><b>${CART[k]}</b><button data-q="${k}" data-d="1" aria-label="Add one">+</button></div></div>`}).join(""):'<div class="empty">Your plate is empty. Add a tiffin you love.</div>';
+  $("#trayTotal").innerHTML=n?`<span>Total (${n} item${n>1?'s':''})</span>₹${sum}`:"";
+  $("#trayWa").style.display=n?"":"none";
+  $("#trayWa").dataset.msg=encodeURIComponent("Hi Bhaavam! My order:\n"+keys.map(k=>`${CART[k]} × ${itemOf(k).name}`).join("\n")+`\nTotal: ₹${sum}`);
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-add]");if(a){e.stopPropagation();addToCart(a.dataset.add,a);return}
+  const q=e.target.closest("[data-q]");if(q){CART[q.dataset.q]=Math.max(0,(CART[q.dataset.q]||0)+ +q.dataset.d);updateCart()}},true);
+const openTray=()=>{updateCart();$("#tray").classList.add("open")};const closeTray=()=>$("#tray").classList.remove("open");
+$("#plateBtn").onclick=()=>cartTotals().n?openTray():(location.hash="",document.getElementById("menu").scrollIntoView());
+$("#trayScrim").onclick=closeTray;$("#trayClose").onclick=closeTray;
+function buildCombos(){$("#combosEl").innerHTML=COMBOS.map(c=>`<div class="combo reveal"><div class="stack">${c.items.map(i=>`<img src="img/${byId[i].img}-s.webp" alt="${byId[i].name}" loading="lazy">`).join("")}</div><div><h3>${c.name}</h3><p>${c.sub}</p><div class="row2"><span class="cp">₹${c.price}</span><button class="add" data-add="combo:${c.id}">+ Add</button></div></div></div>`).join("")}
+
+/* ---------- hero tilt follows mouse / phone ---------- */
+(()=>{let base=44;const set=v=>{if(heroPlate&&!heroPlate.matches(':active'))heroPlate.style.setProperty("--tilt",v.toFixed(1)+"deg")};
+  addEventListener("mousemove",e=>{if(e.clientY>innerHeight)return;set(base+((e.clientY/innerHeight)-.5)*-24)},{passive:true});
+  addEventListener("deviceorientation",e=>{if(e.beta==null)return;set(Math.max(20,Math.min(62,base+(e.beta-45)*-.5)))},{passive:true});})();
+
+/* ---------- gold dust ---------- */
+(()=>{const c=$("#dust"),x=c.getContext("2d");if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;let W,H,P=[],run=true;
+  const rs=()=>{const d=Math.min(2,devicePixelRatio||1);W=c.width=c.offsetWidth*d;H=c.height=c.offsetHeight*d;P=Array.from({length:Math.round(Math.min(46,W/22))},()=>({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.6+.4)*d,v:(Math.random()*.25+.08)*d,a:Math.random()*6.28,s:Math.random()*.02+.005}))};
+  rs();addEventListener("resize",rs);new IntersectionObserver(e=>{run=e[0].isIntersecting;if(run)requestAnimationFrame(f)}).observe(c);
+  function f(){if(!run)return;x.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.a+=p.s;p.x+=Math.sin(p.a)*.3;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
+    const al=.35+.45*Math.sin(p.a*3)**2;const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);g.addColorStop(0,`rgba(255,226,140,${al})`);g.addColorStop(1,"rgba(255,200,90,0)");x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*4,0,6.28);x.fill()}
+    requestAnimationFrame(f)}})();
+
+buildSignatures(); buildPromise(); buildCombos(); buildMisc(); buildLights(); buildRangoli(); buildStrip(); buildGrid(); buildMenu(); buildPillars();
+setHero(0); heroLoop(); observers();
+if(location.hash&&byId[location.hash.slice(1)]) setTimeout(()=>openViewer(location.hash.slice(1)),300);
+</script>
+</body>
+</html>
