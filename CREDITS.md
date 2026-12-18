@@ -4,6 +4,8 @@ Every food photo on this site comes from **Wikimedia Commons** and is used under
 
 These are stand-in photos for the prototype. Swap them for the restaurant's own photos before launch.
 
+**Bhaavam's own photo:** `img/bhaavam-special*.webp` and `img/bhaavam-story.webp` are the restaurant's own tiffin photo, supplied by the owner.
+
 | Dish | File on Commons | Author | Licence |
 |---|---|---|---|
 | Idli | ["Idly".jpg](https://commons.wikimedia.org/wiki/File:%22Idly%22.jpg) | Thamizhpparithi Maari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -26,7 +28,6 @@ These are stand-in photos for the prototype. Swap them for the restaurant's own 
 | Ginger chutney | [More pesarattu and ginger chutney (1861384397).jpg](https://commons.wikimedia.org/wiki/File:More_pesarattu_and_ginger_chutney_(1861384397).jpg) | Upendra Kanda | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | Sambar | [Pumpkin sambar.JPG](https://commons.wikimedia.org/wiki/File:Pumpkin_sambar.JPG) | Kalaiselvi Murugesan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Filter coffee | [Filter Kaapi.jpg](https://commons.wikimedia.org/wiki/File:Filter_Kaapi.jpg) | Rohitvalecha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| Breakfast plate (story section) | [Breakfast South India.jpg](https://commons.wikimedia.org/wiki/File:Breakfast_South_India.jpg) | Harsha K R from Bangalore, India | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | Veg Hakka noodles | [Hakka Noodles.JPG](https://commons.wikimedia.org/wiki/File:Hakka_Noodles.JPG) | Aparna Balasubramanian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Schezwan fried rice | [Schezwan fried rice.jpg](https://commons.wikimedia.org/wiki/File:Schezwan_fried_rice.jpg) | Thamizhpparithi Maari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Gobi Manchurian | [Gobi Manchurian.jpg](https://commons.wikimedia.org/wiki/File:Gobi_Manchurian.jpg) | Harsha K R from Bangalore, India | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
