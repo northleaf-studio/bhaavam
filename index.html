@@ -240,6 +240,12 @@ footer ol a{color:var(--gold2)}
 .silk .pm,.silk .combo{background:linear-gradient(180deg,rgba(255,220,160,.07),rgba(0,0,0,.18));border-color:rgba(217,180,74,.45)}
 .silk .head p,.silk .pm span,.silk .combo p{color:var(--muted)}
 /* promise */
+.trust{display:grid;gap:10px;margin-top:22px}
+@media(min-width:760px){.trust{grid-template-columns:repeat(3,1fr)}}
+.tb{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;border:1px solid rgba(217,180,74,.45);background:rgba(0,0,0,.18)}
+.tb b{font:700 15px Cinzel,serif;color:#2a1d02;background:var(--foil);background-size:200% 100%;padding:6px 10px;border-radius:8px}
+.tb span{font-size:12.5px;color:var(--cream)}
+.tb i{font-style:normal;color:var(--gold2);font-weight:700;letter-spacing:.04em}
 .promise{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(min-width:900px){.promise{grid-template-columns:repeat(3,1fr);gap:20px}}
 .pm{position:relative;padding:20px 16px;border-radius:var(--r);border:1px solid rgba(217,180,74,.28);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.12));text-align:center}
@@ -273,6 +279,11 @@ footer ol a{color:var(--gold2)}
 .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .dgrid .btn{padding:11px 8px;font-size:13.5px;color:#fff}
 .dgrid .btn.wide{grid-column:1/-1}
+.c3d{position:absolute;inset:-6%;width:112%!important;height:112%!important;display:block;cursor:grab;z-index:2}
+.c3d:active{cursor:grabbing}
+.vstage .c3d{position:relative;inset:auto;width:100%!important;height:auto!important;aspect-ratio:1}
+.is3d .plate{display:none}
+.badge3d{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:3;font:700 10px Manrope;letter-spacing:.2em;color:var(--gold2);border:1px solid rgba(217,180,74,.5);border-radius:99px;padding:4px 10px;background:rgba(0,0,0,.3);pointer-events:none}
 /* combos */
 .combos{display:grid;gap:14px}
 @media(min-width:760px){.combos{grid-template-columns:repeat(3,1fr);gap:20px}}
@@ -309,7 +320,7 @@ footer ol a{color:var(--gold2)}
 .bar .mid em{font-style:normal}
 
 /* viewer modal */
-.viewer{position:fixed;inset:0;z-index:60;display:none;flex-direction:column;background:radial-gradient(90% 60% at 50% 35%,#14543f,#041d15 75%);overflow-y:auto;overscroll-behavior:contain}
+.viewer{position:fixed;inset:0;z-index:60;display:none;flex-direction:column;overflow-x:hidden;background:radial-gradient(90% 60% at 50% 35%,#14543f,#041d15 75%);overflow-y:auto;overscroll-behavior:contain}
 .viewer.open{display:flex;animation:vin .35s both}
 @keyframes vin{from{opacity:0}}
 .vtop{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;position:sticky;top:0;z-index:3}
@@ -398,6 +409,11 @@ footer ol a{color:var(--gold2)}
   <div class="wrap">
     <div class="head reveal"><div class="kick">The Bhaavam promise</div><h2>Our word, on every plate</h2><p>Fifty years of feeding families taught us one thing: people come back for food they can trust.</p></div>
     <div class="promise" id="promiseEl"></div>
+    <div class="trust reveal">
+      <div class="tb"><b>FSSAI</b><span>Registered · Reg. No. <i data-fssai></i></span></div>
+      <div class="tb"><b>MSME</b><span>Govt. of India Udyam · <i data-udyam></i></span></div>
+      <div class="tb"><b>Daily</b><span>Fresh batter, chutneys &amp; sambar every morning</span></div>
+    </div>
     <div class="seal reveal">
       <div class="sealmark"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="#d9b44a" stroke-width="1.5"/><circle cx="60" cy="60" r="34" fill="none" stroke="#d9b44a" stroke-width="1"/><g class="ring"><text fill="#f6e08a" font-family="Cinzel" font-size="9" letter-spacing="1"><textPath href="#cp" textLength="270" lengthAdjust="spacing">MADE WITH FEELING · 50+ YEARS OF TRUST ·</textPath></text></g><text x="60" y="66" text-anchor="middle" fill="#fff" font-family="Cinzel" font-size="18" font-weight="600">భావం</text></svg></div>
       <p class="serif">“If it is not good enough for our own family, it will never reach your plate.”</p>
@@ -466,7 +482,7 @@ footer ol a{color:var(--gold2)}
         <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
         <h3>Find us</h3>
         <p id="addr" style="color:#dfe7df"></p>
-        <span class="tbd">Exact address coming soon</span>
+        <span class="tbd" id="landmark"></span>
         <div class="btns" style="margin-top:16px"><a class="btn line" id="mapBtn" target="_blank" rel="noopener">Open in Maps</a></div>
       </div>
       <div class="box reveal">
@@ -490,7 +506,8 @@ footer ol a{color:var(--gold2)}
     <div class="tag foil" style="font:600 11px Cinzel,serif;letter-spacing:.3em;margin-top:8px">WHERE FLAVOURS MEET FEELINGS</div>
     <div class="diya" aria-hidden="true"><span class="flame"></span><svg viewBox="0 0 74 30"><defs><linearGradient id="dg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6dc84"/><stop offset="1" stop-color="#8a5f12"/></linearGradient></defs><path d="M2 4h70C68 22 52 29 37 29S6 22 2 4z" fill="url(#dg)"/><ellipse cx="37" cy="4" rx="35" ry="3.5" fill="#5a3c08"/></svg></div>
     <div class="wish script foil">Warm wishes from the Bhaavam family</div>
-    <div class="small">South Indian Tiffins · Hafeezpet, Hyderabad · Opening soon</div>
+    <div class="small">South Indian Tiffins &amp; Indo-Chinese · Gokul Enclave, Hafeezpet, Hyderabad 500085 · Opening soon</div>
+    <div class="small">FSSAI Reg. No. <span data-fssai></span> · Udyam <span data-udyam></span></div>
     <details>
       <summary>Photo credits: free-licensed images from Wikimedia Commons (tap to see all)</summary>
       <ol id="credits"></ol>
@@ -508,7 +525,7 @@ footer ol a{color:var(--gold2)}
 
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Tiffin 360 degree view">
   <div class="vtop">
-    <span class="vbadge">360° · drag to turn</span>
+    <span class="vbadge">3D · 360° · drag to turn, pinch to zoom</span>
     <button class="round" id="vclose" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
   <div class="vbody">
@@ -547,8 +564,11 @@ const SITE = {
   zomato: "", swiggy: "", magicpin: "", ondc: "",
   instagram: "", facebook: "", youtube: "", googleReviews: "",
   area: "Hafeezpet, Hyderabad, Telangana",
-  address: "",          // full street address once confirmed
-  mapsQuery: "Hafeezpet, Hyderabad",
+  address: "Plot No 810, Gopal Nagar, Gokul Enclave, Venkataramana Colony, Hafeezpet, Hyderabad, Telangana 500085",
+  landmark: "Near Gokul Enclave",
+  mapsQuery: "Gokul Enclave, Gopal Nagar, Hafeezpet, Hyderabad 500085",
+  fssai: "23626028008475",           // FSSAI registration number (show on site as required)
+  udyam: "UDYAM-TS-02-0401662",       // Govt. of India MSME (Udyam) registration
   timings: [
     ["Morning tiffin", "6:30 AM – 11:30 AM"],
     ["Evening tiffin", "5:00 PM – 10:00 PM"],
@@ -659,8 +679,10 @@ function plate(t,{size="",auto=true,dur=24,tilt=48,lazy=true,steam=false}={}){
 const HERO_SEQ=["idli","masala-dosa","vada","pesarattu","ghee-roast","gobi-manchurian","pongal","filter-coffee","hakka-noodles","uttapam","mysore-bonda"];
 const byId=Object.fromEntries(TIFFINS.map(t=>[t.id,t]));
 const heroStage=$("#heroStage"); let heroIdx=0, heroPlate, heroTimer;
+let hero3d=null, v3d=null;
 function setHero(i){
   heroIdx=(i+HERO_SEQ.length)%HERO_SEQ.length; const t=byId[HERO_SEQ[heroIdx]];
+  if(hero3d){ hero3d.setDish(t.id); $("#heroName").innerHTML=`<div class="fade"><b>${t.name}</b><small>${t.te} · ₹${t.price}</small></div>`; return; }
   const np=plate(t,{dur:26,tilt:44,lazy:false,steam:true}); np.style.position="absolute"; np.style.inset="0";
   if(heroPlate){const old=heroPlate; heroStage.insertBefore(np,old); old.classList.add("out"); setTimeout(()=>old.remove(),1000);} else heroStage.appendChild(np);
   attachDrag(np,{hero:true});
@@ -669,7 +691,23 @@ function setHero(i){
   // preload next
   const n=byId[HERO_SEQ[(heroIdx+1)%HERO_SEQ.length]]; const im=new Image(); im.src=`img/${n.img}.webp`;
 }
-function heroLoop(){clearInterval(heroTimer);heroTimer=setInterval(()=>setHero(heroIdx+1),5200)}
+function heroLoop(){clearInterval(heroTimer);heroTimer=setInterval(()=>setHero(heroIdx+1),hero3d?7000:5200)}
+
+function enable3D(){
+  if(!window.BH3D||hero3d)return;
+  try{
+    hero3d=new BH3D.Viewer(heroStage,{hero:true}); heroStage.classList.add("is3d");
+    heroStage.querySelectorAll(".plate").forEach(p=>p.remove()); heroPlate=null;
+    heroStage.insertAdjacentHTML("beforeend",'<span class="badge3d">3D · 360°</span>');
+    hero3d.onStart=()=>clearInterval(heroTimer); hero3d.onEnd=()=>heroLoop();
+    let px=0,py=0; const cv=hero3d.renderer.domElement;
+    cv.addEventListener("pointerdown",e=>{px=e.clientX;py=e.clientY});
+    cv.addEventListener("click",e=>{if(Math.hypot(e.clientX-px,e.clientY-py)<6)openViewer(HERO_SEQ[heroIdx])});
+    setHero(heroIdx); heroLoop();
+    $(".hint").lastChild.textContent="Drag to turn the 3D plate · tap to open";
+  }catch(err){hero3d=null;console.warn("3D unavailable",err)}
+}
+addEventListener("bh3d-ready",enable3D);
 
 /* ---------- drag to rotate (hero + viewer) ---------- */
 function attachDrag(el,opt={}){
@@ -732,11 +770,12 @@ function openViewer(id){
   history.pushState({v:1},"","#"+id);
 }
 function closeViewer(fromPop){ if(!viewer.classList.contains("open"))return; viewer.classList.remove("open"); document.body.style.overflow="";
-  if(vPlate){vPlate.remove();vPlate=null} if(!fromPop&&history.state&&history.state.v)history.back(); lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true});}
+  if(vPlate){vPlate.remove();vPlate=null} if(v3d)v3d.stop(); if(!fromPop&&history.state&&history.state.v)history.back(); lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true});}
 function renderViewer(){
-  const t=TIFFINS[vIdx]; const st=$("#vstage"); if(vPlate)vPlate.remove();
+  const t=TIFFINS[vIdx]; const st=$("#vstage"); if(vPlate){vPlate.remove();vPlate=null}
   const tilt=$("#vTop").classList.contains("on")?0:52;
-  vPlate=plate(t,{dur:30,tilt,lazy:false,auto:viewerAuto,steam:true}); st.appendChild(vPlate); attachDrag(vPlate,{viewer:true});
+  if(window.BH3D){ try{ if(!v3d)v3d=new BH3D.Viewer(st,{}); v3d.setDish(t.id); v3d.setAuto(viewerAuto); v3d.setView(tilt===0); v3d.start(); }catch(e){v3d=null} }
+  if(!v3d){ vPlate=plate(t,{dur:30,tilt,lazy:false,auto:viewerAuto,steam:true}); st.appendChild(vPlate); attachDrag(vPlate,{viewer:true}); }
   const msg=encodeURIComponent(`Hi Bhaavam! I'd like to order: ${t.name}`);
   $("#vinfo").innerHTML=`<div class="fade"><div class="te">${t.te}</div><h2>${t.name}</h2><p>${t.desc}</p>
     <div class="vprice">${t.price==null?'Free <small>with every tiffin</small>':'₹'+t.price+(t.unit?` <small>${t.unit}</small>`:'')+' <small>· indicative</small>'}</div>
@@ -753,10 +792,10 @@ $("#vclose").onclick=()=>closeViewer();
 window.addEventListener("popstate",()=>closeViewer(true));
 document.addEventListener("keydown",e=>{ if(!viewer.classList.contains("open"))return;
   if(e.key==="Escape")closeViewer(); if(e.key==="ArrowRight")$("#vnext").click(); if(e.key==="ArrowLeft")$("#vprev").click();});
-$("#vSpin").onclick=e=>{viewerAuto=!viewerAuto;e.currentTarget.classList.toggle("on",viewerAuto);
+$("#vSpin").onclick=e=>{viewerAuto=!viewerAuto;e.currentTarget.classList.toggle("on",viewerAuto);if(v3d){v3d.setAuto(viewerAuto);return}
   const sp=$(".spin",vPlate); if(viewerAuto){sp.style.transform="";vPlate.classList.add("auto")}else{const m=new DOMMatrix(getComputedStyle(sp).transform);sp.style.transform=`rotateZ(${Math.atan2(m.b,m.a)*180/Math.PI}deg)`;vPlate.classList.remove("auto")}};
-$("#vTop").onclick=()=>{$("#vTop").classList.add("on");$("#vTable").classList.remove("on");vPlate._setTilt(0)};
-$("#vTable").onclick=()=>{$("#vTable").classList.add("on");$("#vTop").classList.remove("on");vPlate._setTilt(52)};
+$("#vTop").onclick=()=>{$("#vTop").classList.add("on");$("#vTable").classList.remove("on");v3d?v3d.setView(true):vPlate._setTilt(0)};
+$("#vTable").onclick=()=>{$("#vTable").classList.add("on");$("#vTop").classList.remove("on");v3d?v3d.setView(false):vPlate._setTilt(52)};
 /* swipe on viewer info area to change dish */
 (()=>{let sx=null;const inf=$("#vinfo");inf.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
   inf.addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)(dx<0?$("#vnext"):$("#vprev")).click();sx=null});})();
@@ -821,7 +860,8 @@ function buildMisc(){
   const r=["Opening soon","South Indian tiffins","Hafeezpet · Hyderabad","Idli · Dosa · Pesarattu · Filter coffee","Made with feeling"];
   $("#ribbon").innerHTML=r.concat(r,r,r).map(x=>`<span>${x}</span>`).join("");
   $("#times").innerHTML=SITE.timings.map(([a,b])=>`<div class="time"><span>${a}</span><b>${b}</b></div>`).join("");
-  $("#addr").textContent=SITE.address||SITE.area;
+  $("#addr").textContent=SITE.address||SITE.area; $("#landmark").textContent=SITE.landmark||"";
+  document.querySelectorAll("[data-fssai]").forEach(e=>e.textContent=SITE.fssai); document.querySelectorAll("[data-udyam]").forEach(e=>e.textContent=SITE.udyam);
   $("#mapBtn").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(SITE.address||SITE.mapsQuery);
   $("#yr").textContent=new Date().getFullYear();
   const lk=([k,l,c],wide)=>`<a class="btn${wide?' wide':''}" style="background:${c}" ${SITE[k]?`href="${SITE[k]}" target="_blank" rel="noopener"`:`href="#" data-soon="${l}"`}>${l}</a>`;
@@ -876,8 +916,10 @@ function buildCombos(){$("#combosEl").innerHTML=COMBOS.map(c=>`<div class="combo
     requestAnimationFrame(f)}})();
 
 buildSignatures(); buildPromise(); buildCombos(); buildMisc(); buildLights(); buildRangoli(); buildStrip(); buildGrid(); buildMenu(); buildPillars();
-setHero(0); heroLoop(); observers();
+setHero(0); heroLoop(); observers(); enable3D();
 if(location.hash&&byId[location.hash.slice(1)]) setTimeout(()=>openViewer(location.hash.slice(1)),300);
 </script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="js/dish3d.js"></script>
 </body>
 </html>
