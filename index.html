@@ -459,8 +459,9 @@ footer ol a{color:var(--gold2)}
     <div class="reveal"><div class="arch"><img src="img/breakfast.webp" alt="Idli, medu vada, coconut chutney and tomato chutney on a steel plate" loading="lazy" width="960" height="960"></div></div>
     <div class="reveal">
       <div class="head" style="text-align:left;margin-bottom:0"><div class="kick">Our story</div><h2>Made with feeling</h2></div>
-      <p class="lead">Bhaavam means feeling. For over 50 years our family has fed people, and we believe every tiffin should taste like it was made just for you.</p>
+      <p class="lead">Made with love, served with feeling. Bhaavam means feeling. For over 50 years our family has fed people, and we believe every tiffin should taste like it was made just for you.</p>
       <p>Mornings in Hyderabad begin at the tiffin centre: the hiss of batter on a hot tawa, sambar bubbling in a big brass pot, filter coffee poured from high so it froths. Bhaavam brings that morning to Hafeezpet, with recipes from home kitchens across Andhra, Telangana, Karnataka and Tamil Nadu.</p>
+      <p>Our grandmothers always said that food cooked with love sits light on the stomach and warms the heart. That is how we cook: every vegetable, every grain of rice and every coconut comes from the best fields and trusted farms we know, and we pick it fresh every morning.</p>
       <p>Every item is made by our master chefs, cooks who have spent their lives at the tawa and the idli steamer. They grind the batter fresh, make the chutneys every morning and cook every dosa to order. Simple food, made the slow way, and served warm.</p>
       <div class="stats"><div class="stat"><b class="foil">50+</b><span>Years in food</span></div><div class="stat"><b class="foil">Master</b><span>Chefs at every tawa</span></div><div class="stat"><b class="foil">20</b><span>Classic tiffins</span></div><div class="stat"><b class="foil">Fresh</b><span>Every morning</span></div></div>
       <div class="pillars" id="pillars"></div>
@@ -842,10 +843,10 @@ function buildSignatures(){
     :`<div class="rv first"><div class="st">★ ★ ★ ★ ★</div><q>Your review could be the first.</q><span>Reviews from our guests will appear here once we open.</span></div>`;
 }
 function buildPromise(){
-  const P=[["Pure ingredients","Fresh coconut, cold-pressed oils, pure ghee. No artificial colours, no shortcuts.","M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"],
+  const P=[["Best from the fields","Fresh produce from trusted farms, fresh coconut, pure ghee. No artificial colours.","M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"],
     ["Spotless kitchen","Clean, open kitchen and RO-filtered water for cooking and drinking.","M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"],
     ["Made to order","Every dosa hits the tawa only after you order. Nothing sits waiting.","M12 7v5l3 2M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"],
-    ["Master chefs","Cooks with decades at the tawa, following family recipes.","M7 10a4 4 0 1 1 3-6.5A4 4 0 1 1 17 10v4H7zM7 14h10v6H7z"],
+    ["Made with love","Master chefs cooking family recipes the way you would at home.","M7 10a4 4 0 1 1 3-6.5A4 4 0 1 1 17 10v4H7zM7 14h10v6H7z"],
     ["Honest prices","Fair Hafeezpet prices with unlimited sambar and chutneys.","M6 4h12M6 9h12M9 4c5 0 5 10 0 10H6l8 7"],
     ["Hot on your plate","Served straight from the stove, fast. Your coffee stays frothy.","M5 9h11v6a5 5 0 0 1-10 0zM16 10h2a2 2 0 0 1 0 4h-2M8 3c0 2 2 2 2 4M12 3c0 2 2 2 2 4"]];
   $("#promiseEl").innerHTML=P.map(([b,t,d])=>`<div class="pm reveal"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg></div><b>${b}</b><span>${t}</span></div>`).join("");
@@ -857,7 +858,7 @@ function buildPillars(){
 
 /* ---------- misc ---------- */
 function buildMisc(){
-  const r=["Opening soon","South Indian tiffins","Hafeezpet · Hyderabad","Idli · Dosa · Pesarattu · Filter coffee","Made with feeling"];
+  const r=["Opening soon","South Indian tiffins","Hafeezpet · Hyderabad","Idli · Dosa · Pesarattu · Filter coffee","Made with love & feeling"];
   $("#ribbon").innerHTML=r.concat(r,r,r).map(x=>`<span>${x}</span>`).join("");
   $("#times").innerHTML=SITE.timings.map(([a,b])=>`<div class="time"><span>${a}</span><b>${b}</b></div>`).join("");
   $("#addr").textContent=SITE.address||SITE.area; $("#landmark").textContent=SITE.landmark||"";
