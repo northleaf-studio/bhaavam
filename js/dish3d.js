@@ -322,8 +322,10 @@ const NO_PLATE = new Set(["filter-coffee", "hakka-noodles", "schezwan-rice", "ve
 const HOT = new Set(["idli", "vada", "plain-dosa", "masala-dosa", "ghee-roast", "onion-dosa", "rava-dosa", "pesarattu", "upma", "pongal", "puri", "uttapam", "mysore-bonda", "punugulu", "sambar", "filter-coffee", "hakka-noodles", "schezwan-rice", "gobi-manchurian", "veg-manchurian", "paneer-manchurian"]);
 
 /* ---------- real-photo relief dish ---------- */
-function photoRelief(id, R = 1.52) {
+function photoRelief(id, R = 1.68, Z = 0.84) {
   const geo = new THREE.RingGeometry(0.0001, R, 180, 90); geo.rotateX(-Math.PI / 2);
+  // zoom into the photo centre so the photo's own plate edge is hidden
+  const uv = geo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, 0.5 + (uv.getX(i) - 0.5) * Z, 0.5 + (uv.getY(i) - 0.5) * Z);
   const mat = new THREE.MeshPhysicalMaterial({ map: photo(id), roughness: 0.55, clearcoat: 0.25, clearcoatRoughness: 0.5, envMapIntensity: 0.35 });
   const mesh = new THREE.Mesh(geo, mat); mesh.castShadow = true; mesh.receiveShadow = true; mesh.position.y = 0.03;
   const img = new Image(); img.src = `img/${id}-s.webp`;
@@ -333,7 +335,7 @@ function photoRelief(id, R = 1.52) {
     const p = geo.attributes.position;
     for (let i = 0; i < p.count; i++) {
       const x = p.getX(i), z = p.getZ(i), r = Math.hypot(x, z) / R;
-      const u = Math.min(N - 1, Math.max(0, ((x / R + 1) / 2) * N | 0)), v = Math.min(N - 1, Math.max(0, ((z / R + 1) / 2) * N | 0));
+      const u = Math.min(N - 1, Math.max(0, ((x / R * Z + 1) / 2) * N | 0)), v = Math.min(N - 1, Math.max(0, ((z / R * Z + 1) / 2) * N | 0));
       const k = (v * N + u) * 4, lum = (0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2]) / 255;
       const fall = r > 0.82 ? Math.max(0, 1 - (r - 0.82) / 0.18) : 1, f = fall * fall * (3 - 2 * fall);
       p.setY(i, (0.04 + Math.max(lum - 0.3, -0.08) * 0.26) * f + 0.012 * (1 - f));
@@ -346,7 +348,7 @@ function photoRelief(id, R = 1.52) {
 }
 
 export function buildDish(id, mode = "photo") {
-  if (mode === "photo") { const g = new THREE.Group(); g.add(brassPlate(1.95)); g.add(photoRelief(id)); return g; }
+  if (mode === "photo") { const g = new THREE.Group(); g.add(brassPlate(2.0)); g.add(photoRelief(id, 1.68, id === "filter-coffee" ? 1 : 0.84)); return g; }
   seed = 1 + [...id].reduce((a, c) => a + c.charCodeAt(0), 0);
   const g = new THREE.Group();
   if (!NO_PLATE.has(id)) g.add(brassPlate());
@@ -368,7 +370,7 @@ export class Viewer {
     r.domElement.className = "c3d"; container.appendChild(r.domElement);
     const s = this.scene = new THREE.Scene();
     const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; s.environmentIntensity = 0.7; pm.dispose();
-    this.cam = new THREE.PerspectiveCamera(30, 1, 0.1, 60); this.cam.position.set(0, 4.9, 6.5);
+    this.cam = new THREE.PerspectiveCamera(30, 1, 0.1, 60); this.cam.position.set(0, 6.6, 4.7);
     const key = new THREE.DirectionalLight(0xffe0b0, 2.6); key.position.set(3, 6, 2.5); key.castShadow = true;
     key.shadow.mapSize.set(1024, 1024); Object.assign(key.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3, near: 1, far: 15 }); key.shadow.bias = -0.0005; key.shadow.radius = 6;
     s.add(key, new THREE.HemisphereLight(0xfff1dc, 0x0b3b2e, 0.55));
@@ -385,7 +387,7 @@ export class Viewer {
     ctl.enableDamping = true; ctl.dampingFactor = 0.08; ctl.enablePan = false; ctl.autoRotate = true; ctl.autoRotateSpeed = hero ? 2.2 : 1.6;
     ctl.minPolarAngle = 0.05; ctl.maxPolarAngle = 1.38; ctl.minDistance = 3.6; ctl.maxDistance = 9; ctl.target.set(0, 0.25, 0);
     ctl.enableZoom = !hero; ctl.rotateSpeed = 0.8;
-    if (hero) r.domElement.style.touchAction = "pan-y";
+    if (hero) { r.domElement.style.touchAction = "pan-y"; this.cam.position.set(0, 6.9, 5.0); ctl.target.set(0, 0.02, 0); ctl.minPolarAngle = 0.4; ctl.maxPolarAngle = 1.0; }
     ctl.addEventListener("start", () => { this.interacting = true; this.onStart && this.onStart(); });
     ctl.addEventListener("end", () => { this.interacting = false; this.onEnd && this.onEnd(); });
     this.clock = new THREE.Clock(); this.running = false; this.visible = true;
@@ -401,7 +403,7 @@ export class Viewer {
     this.start();
   }
   setAuto(b) { this.auto = b; this.controls.autoRotate = b; }
-  setView(top) { this.targetPolar = top ? 0.06 : 0.92; }
+  setView(top) { this.targetPolar = top ? 0.06 : 0.62; }
   start() { if (this.running || !this.visible || document.hidden) return; this.running = true; this.clock.getDelta(); this.loop(); }
   stop() { this.running = false; }
   loop() {

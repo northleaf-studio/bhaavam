@@ -88,7 +88,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 @media(min-width:900px){.stage{width:min(40vw,37svh,480px)}}
 .glow{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(255,190,90,.38),rgba(255,170,60,.12) 38%,transparent 66%);animation:breathe 5s ease-in-out infinite}
 @keyframes breathe{50%{transform:scale(1.06);opacity:.8}}
-.rangoli{position:absolute;inset:-12%;opacity:.55;animation:spin 120s linear infinite}
+.rangoli{position:absolute;inset:-4%;opacity:.55;animation:spin 120s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* ---------- PLATE (shared 360 component) ---------- */
@@ -112,7 +112,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .steam i:nth-child(1){left:18%}.steam i:nth-child(2){left:42%;animation-delay:1.4s}.steam i:nth-child(3){left:64%;animation-delay:2.7s}
 @keyframes rise{0%{transform:translateY(20%) scaleX(.6);opacity:0}25%{opacity:.75}100%{transform:translateY(-70%) translateX(14px) scaleX(1.5);opacity:0}}
 
-.dishname{position:relative;z-index:3;margin-top:-10px;min-height:60px}
+.dishname{position:relative;z-index:3;margin-top:22px;min-height:60px}
 .dishname b{display:block;font:600 clamp(26px,7vw,40px)/1.1 "Cormorant Garamond",serif;color:#fff}
 .dishname small{display:block;color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
 .fade{animation:fadeup .7s both}
@@ -284,7 +284,7 @@ footer ol a{color:var(--gold2)}
 .c3d:active{cursor:grabbing}
 .vstage .c3d{position:relative;inset:auto;width:100%!important;height:auto!important;aspect-ratio:1}
 .is3d .plate{display:none}
-.badge3d{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:3;font:700 10px Manrope;letter-spacing:.2em;color:var(--gold2);border:1px solid rgba(217,180,74,.5);border-radius:99px;padding:4px 10px;background:rgba(0,0,0,.3);pointer-events:none}
+.badge3d{position:absolute;left:50%;bottom:-7%;transform:translateX(-50%);z-index:3;font:700 10px Manrope;letter-spacing:.2em;color:var(--gold2);border:1px solid rgba(217,180,74,.5);border-radius:99px;padding:4px 10px;background:rgba(0,0,0,.3);pointer-events:none}
 /* combos */
 .combos{display:grid;gap:14px}
 @media(min-width:760px){.combos{grid-template-columns:repeat(3,1fr);gap:20px}}
@@ -929,6 +929,6 @@ setHero(0); heroLoop(); observers(); enable3D();
 if(location.hash&&byId[location.hash.slice(1)]) setTimeout(()=>openViewer(location.hash.slice(1)),300);
 </script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script type="module" src="js/dish3d.js?v=2"></script>
+<script type="module" src="js/dish3d.js?v=5"></script>
 </body>
 </html>
